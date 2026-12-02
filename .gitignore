@@ -8,3 +8,6 @@ ms/*.log
 ms/*.out
 ms/*.pdf
 ms/*.synctex.gz
+
+# Local copies of third-party papers.
+lit/papers/**/*.pdf

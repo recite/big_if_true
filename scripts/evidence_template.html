@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summary of studies on vote choice</title>
+<style>
+*{box-sizing:border-box}body{color:#292b2a;margin:0;font:16px/1.4 "PT Serif",Georgia,serif}main{padding:22px clamp(12px,2vw,36px) 40px}h1{font-size:1.8rem;margin:.4em 0}a,summary{color:#184f79}header p{margin:.3em 0;max-width:100ch}nav,form,output,small,summary{font:14px/1.35 "Source Sans 3",Arial,sans-serif}nav,form{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}form{margin:14px 0}input,select,button{font:inherit;padding:5px}
+.table{overflow:auto;max-height:76vh;border-block:2px solid #333}table{width:100%;min-width:1380px;border-collapse:separate;border-spacing:0}th,td{text-align:left;vertical-align:top;padding:.55em .6em}th{position:sticky;top:0;background:#f4f3ef;border-bottom:1px solid #333;z-index:1;font-size:.93em}td{border-bottom:1px solid #cfcfca;font-size:.91rem}td:first-child{font-weight:bold}td p{margin:0 0 .38em}td p:last-child{margin:0}td small{color:#494949}td:nth-child(9){width:25%}td:nth-child(2){width:22%}td:nth-child(3){width:13%}td:nth-child(7){width:6%}.result+.result{margin-top:.65em;padding-top:.55em;border-top:1px dotted #b9bab6}.result>a{font-size:.85em}details p{margin:.25em 0}summary{cursor:pointer;font-size:12px}output{margin-left:auto}footer{max-width:100ch;margin-top:12px;font-size:.9em}[hidden]{display:none!important}
+@media print{form,nav,summary{display:none}.table{overflow:visible;max-height:none}table{min-width:0}td,th{font-size:8pt}th{position:static}@page{size:landscape}}
+</style></head><body><main><nav><a href="vote_choice_review.pdf">Literature review (PDF)</a><a href="vote_choice_estimates.csv" download>Comparison data (CSV)</a></nav>
+<header><h1>Summary of studies on vote choice</h1><p>{{publication_count}} publications and {{row_count}} comparisons. Each row covers one publication. Results link to the source table or figure.</p></header>
+<form id="filters" hidden><label>Location <select id="country"><option value="">All locations</option><option value="@focus">Developing-country studies in this review</option>{{countries}}</select></label><label>Find a study <input type="search" id="query" placeholder="Author, topic, or outcome"></label><button type="reset">Show all</button><output id="total"></output></form>
+<div class="table" tabindex="0" role="region" aria-label="Literature review table"><table><thead><tr><th>Study</th><th>Notes</th><th>Sample</th><th>Location</th><th>Election year(s)</th><th>Kind of data for outcomes</th><th>Number of outcomes¹</th><th>Outcomes</th><th>Results</th></tr></thead><tbody>{{rows}}</tbody></table><p id="empty" hidden>No matching studies.</p></div>
+<footer>¹ Verified primary outcome domains where available. A dash means the count has yet to be established. Elections and survey tasks can have several estimates for one outcome. “pp” means percentage points. The developing-country selection covers Benin, Brazil, Burkina Faso, Colombia, India, Mexico, the Philippines, Sierra Leone and Uganda, including pooled studies.</footer>
+</main><script>
+const form=document.querySelector('#filters'), country=form.querySelector('#country'), query=form.querySelector('#query');
+const rows=[...document.querySelectorAll('tbody tr')].map(row=>[row,row.textContent.toLowerCase()]);
+function filter(){
+ const terms=query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+ let count=0;
+ for(const [row,text] of rows){
+  const matches=country.value==='@focus'?row.dataset.focus==='1':!country.value||row.dataset.locations.split('|').includes(country.value);
+  row.hidden=!(matches && terms.every(t=>text.includes(t))); if(!row.hidden) count++;
+ }
+ document.querySelector('#total').textContent=count+' of '+rows.length+' publications';
+ document.querySelector('#empty').hidden=count!==0;
+}
+function sync(){country.value=location.hash==='#developing-country-evidence'?'@focus':'';filter()}
+form.hidden=false;form.addEventListener('input',filter);form.addEventListener('reset',()=>setTimeout(()=>{history.replaceState(null,'',location.pathname+location.search);filter()},0));
+country.addEventListener('change',()=>{history.replaceState(null,'',location.pathname+location.search+(country.value==='@focus'?'#developing-country-evidence':''))});
+window.addEventListener('hashchange',sync);sync();
+</script></body></html>

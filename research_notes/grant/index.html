@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Grant’s Texas ballot-order estimates</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="checking-grants-texas-ballot-order-estimates">Checking Grant’s
+Texas ballot-order estimates</h1>
+<p>Grant offers his ballot-order files on request. A coauthor’s public R
+package supplies the county ballot order for five 2014 Republican
+primary races, including railroad commissioner, attorney general and
+comptroller. It also contains lieutenant governor and US senator. The
+package omits the governor and judicial races. County returns alone give
+each candidate’s votes but do not identify who appeared first. Neither
+the current working directory nor the public sources I checked contained
+the complete assignment records for the 2014 chief justice race or the
+2016 Green race. <a href="https://profiles.shsu.edu/dpg006/">Grant’s
+data offer</a> · <a
+href="https://github.com/sheridanlgrant/targetedordertest/tree/5da15067acbb4d5d5ed128b94874819c8cdabfa6/data">Public
+data directory</a> · <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf">Grant,
+working paper</a></p>
+<h2 id="how-unusual-was-green-versus-green">How unusual was Green versus
+Green?</h2>
+<p>Across the 24 contested statewide offices and rounds in Grant’s 2014
+Texas data, the median first-versus-last effect was <strong>4.35
+percentage points</strong>. Each race gets one vote in this median. The
+closest matches are the five two-person Republican judicial races. All
+had distinct surnames. Their median was <strong>8.98</strong>, and their
+largest estimate was <strong>10.48</strong>. The 2016 Green estimate of
+<strong>19.44</strong> exceeded that maximum by <strong>8.96
+points</strong>. Grant reports no estimates for Lehrmann–Massengale or
+Guzman–Pool, the other two Supreme Court contests on the 2016 Republican
+ballot. <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf#page=36">Grant,
+Table 5</a> · <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf#page=42">2016
+result, Figure 2</a></p>
+<p>Each cell below gives the adjusted advantage of appearing first in
+percentage points of candidate vote share, followed by Grant’s
+approximate standard error in parentheses. A dash means Table 5 has no
+estimate for that office and round. The eight-candidate Republican
+Senate primary occupies two printed rows and counts as one race. Ballot
+order was drawn separately by county party, with evidence of departures
+from the prescribed lottery in some races. <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf#page=36">Grant,
+Tables 4–5</a></p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Office</th>
+<th style="text-align: right;">Republican primary</th>
+<th style="text-align: right;">Democratic primary</th>
+<th style="text-align: right;">Republican runoff</th>
+<th style="text-align: right;">Democratic runoff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U.S. Senate</td>
+<td style="text-align: right;">1.49 (0.13)</td>
+<td style="text-align: right;">5.95 (0.52)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">3.74 (1.68)</td>
+</tr>
+<tr>
+<td>Governor</td>
+<td style="text-align: right;">0.52 (0.15)</td>
+<td style="text-align: right;">4.02 (1.14)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Lieutenant governor</td>
+<td style="text-align: right;">2.00 (0.60)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2.32 (1.24)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Attorney general</td>
+<td style="text-align: right;">4.69 (0.60)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2.51 (0.89)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Comptroller</td>
+<td style="text-align: right;">2.88 (0.46)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Land commissioner</td>
+<td style="text-align: right;">2.18 (0.52)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Agriculture commissioner</td>
+<td style="text-align: right;">5.67 (0.67)</td>
+<td style="text-align: right;">4.68 (0.71)</td>
+<td style="text-align: right;">5.25 (1.17)</td>
+<td style="text-align: right;">1.74 (1.47)</td>
+</tr>
+<tr>
+<td>Railroad commissioner</td>
+<td style="text-align: right;">3.83 (0.59)</td>
+<td style="text-align: right;">7.39 (0.87)</td>
+<td style="text-align: right;">3.40 (1.00)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Supreme Court, chief justice</td>
+<td style="text-align: right;">10.48 (0.72)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Supreme Court, Place 6</td>
+<td style="text-align: right;">8.90 (0.64)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Supreme Court, Place 8</td>
+<td style="text-align: right;">6.99 (0.56)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Court of Criminal Appeals, Place 3</td>
+<td style="text-align: right;">8.98 (1.00)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Court of Criminal Appeals, Place 4</td>
+<td style="text-align: right;">5.50 (0.46)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>Court of Criminal Appeals, Place 9</td>
+<td style="text-align: right;">9.61 (0.74)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<p>The 2014 Supreme Court pairs were Hecht–Talton, Brown–Pool and
+Johnson–McCally. The Criminal Appeals pairs were Richardson–Walther and
+Kirkendall–Newell. Place 4 had three candidates (Davis, Wood and Yeary),
+so its 5.50-point estimate compares first with third. The ballot
+drawings changed the order while holding the candidates fixed. They
+cannot tell us whether a voter who marked the first Green intended to
+choose the other Green or turned to ballot order because they had no
+preference. Grant also reports roughly twice as many primary voters in
+the 2016 presidential year as in 2014. The difference across years
+cannot be attributed to the surname alone. <a
+href="https://www.sos.texas.gov/elections/forms/enrrpts/2014-rep-primary.pdf#page=9">Candidate
+names, Texas Secretary of State</a> · <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf">Grant,
+discussion and footnote 8</a></p>
+<h2 id="other-large-ballot-order-estimates">Other large ballot-order
+estimates</h2>
+<p>Koppell and Steen (2004) studied a separate set of same-party
+contests in New York City’s 1998 Democratic primary. For Democratic
+state committeeman in Assembly District 74, the candidate in the first
+slot took <strong>61.3%</strong> of the 5,317 votes across 76 precincts.
+The second slot took <strong>38.7%</strong>. Why use 50% as the
+benchmark? Imagine two equally large precincts where A gets 70 votes and
+B gets 30, whichever name comes first. Put A first in one precinct and B
+first in the other. The first slot collects 70 + 30 = 100 of the 200
+votes, even though A wins 70% overall. In the actual race, the authors
+report the excess over that benchmark: <strong>61.3 − 50 = 11.3
+points</strong>. The gap between the slots is twice as large:
+<strong>61.3 − 38.7 = 22.6 points</strong>. If each order accounts for
+half the votes, that gap also equals the difference in A’s vote share
+when listed first versus second, the comparison of interest in Texas.
+Interpreting it causally requires that the precincts receiving the two
+orders were comparable in their underlying candidate support. New York
+rotated names across numbered precincts, and equal numbers of precincts
+can cast unequal numbers of votes. Across 75 local contests, the median
+first-slot advantage over an equal share was <strong>3.6
+points</strong>, ranging from <strong>−10.6 to +11.4</strong>. <a
+href="https://r.jordan.im/download/psychology/koppell2004.pdf">Koppell
+and Steen, methods and Table 2, pp. 270–276</a></p>
+<p>California’s 2000 presidential election supplies a high-information
+comparison. Krosnick, Miller and Tichy reported that George W. Bush’s
+vote share was <strong>9.45 points higher</strong> where he appeared
+first than where he appeared seventh. Ho and Imai got
+<strong>9.40</strong> from the same election (p=.12). California drew a
+single statewide alphabet. Bush started fifth in Assembly District 1.
+Rotation put him first in districts 5, 12, 19 and so on, and seventh in
+districts 6, 13, 20 and so on. For Bush, the lottery could shift the
+pattern to another starting district, but the rest of the pattern was
+fixed. <a
+href="https://web.stanford.edu/dept/communication/faculty/krosnick/docs/2004/2004%20Ballot%20order%20chapter2.pdf">Original,
+Table 4.2</a> · <a
+href="https://imai.fas.harvard.edu/research/files/alphabet.pdf#page=12">Ho
+and Imai, Figure 1 and Table 3</a></p>
+<p>We reconstructed those groups from state records. In the 11
+Bush-first districts, Republican registration averaged
+<strong>33.12%</strong> and Bush’s vote <strong>40.35%</strong>. In the
+11 Bush-last districts, the corresponding shares were
+<strong>26.78%</strong> and <strong>30.95%</strong>. Each district
+receives equal weight. Holding the comparison fixed and adjusting
+linearly for Republican registration in these 22 districts reduces the
+Bush gap from <strong>9.40 to 1.15 points</strong>. This is our
+descriptive adjustment. Ho and Imai’s <strong>0.97</strong> compares
+first with all six lower positions (p=.83), a different question. Across
+California races from 1978–2002, Ho and Imai put the average
+first-versus-rest effect for Republicans at −0.06 points in general
+elections and +2.16 in primaries. Together the registration imbalance
+and the sensitivity of the estimate make this election weak evidence
+that moving Bush’s name moved nine points of votes. <a
+href="https://elections.cdn.sos.ca.gov/statewide-elections/2000-general/2000-general-random-alpha.pdf">August
+alphabet draw</a> · <a
+href="https://elections.cdn.sos.ca.gov/ror/ror-pages/29day-presgen-00/assembly.pdf">October
+10 registration</a> · <a
+href="https://elections.cdn.sos.ca.gov/sov/2000-general/ssov/assem-dis.pdf">November
+7 returns</a></p>
+<p>The draw took place August 17. Registration was measured October 10,
+ahead of the November 7 vote. Registration is the Republican share of
+all registered voters. Bush’s vote share uses votes for the seven named
+candidates. We calculated the shares in each district before taking
+group means. In the 22 endpoint districts, a regression of Bush’s share
+on a first-position indicator and the Republican registration share
+gives a registration slope of 1.3024. The adjusted first-position
+coefficient is 9.4042 − 1.3024 × 6.3373 = 1.15 points. This calculation
+assumes a common linear relationship across those districts. Across all
+80 districts, the correlation between registration and vote share is
+0.9805. <a href="../california_2000/assembly_districts.csv">District
+counts</a> · <a href="../california_2000/check.py">Reproduce the
+calculation</a></p>
+<h3 id="follow-up-on-bush-in-california">Follow-up on Bush in
+California</h3>
+<p>Pasek et al. (2014), including Krosnick, returned to California with
+402 candidacies in 76 statewide general-election contests from 1976
+through 2006. They explicitly agreed that the rotation in
+seven-candidate races on the 1990s district map put districts with
+different partisan compositions in different ballot-order groups. Their
+analysis adjusted for Democratic registration as a share of Democratic
+and Republican registration. Among 145 major-party candidacies, the
+average adjusted first-versus-last advantage was <strong>0.86 percentage
+points</strong> (range <strong>−2.40 to +2.88</strong>). Across all 402
+candidacies, the largest first-versus-last difference fell from
+<strong>9.39</strong> unadjusted to <strong>3.84</strong> adjusted.
+Those are maxima across races and can belong to different candidates.
+The authors argued that a small average advantage remained detectable
+across elections. <a
+href="https://www.researchgate.net/publication/278135964_Prevalence_and_Moderators_of_the_Candidate_Name-Order_Effect">Pasek
+et al., Tables 2–3 and discussion</a> · <a
+href="https://doi.org/10.1093/poq/nfu013">Published article</a></p>
+<p>MacInnis et al. (2021), including original authors Miller and
+Krosnick, explicitly identify <strong>1.7 points</strong> as the later
+Pasek et al. estimate for Bush in California in 2000 and describe it as
+marginally significant. Pasek et al. describe their individual-candidate
+figure as comparing first with the mean of the other positions. The 1.7
+should therefore be kept distinct from our registration-adjusted
+<strong>1.15</strong> for first versus seventh. MacInnis et al. also
+examine a new presidential election. In New Hampshire in 2016, whole
+party columns rotated across voting places. Trump gained <strong>1.7
+points</strong> when his column came first (p=.049) and Clinton
+<strong>1.5</strong> (p=.071). The authors checked the 2012 presidential
+returns in those same places and reported comparable prior party vote
+shares across the 2016 order groups. These estimates come from a
+different electorate and a different ballot design. <a
+href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0248049">MacInnis
+et al., randomization checks, general-election results and
+discussion</a></p>
+<h2 id="the-judicial-primary-in-2016">The judicial primary in 2016</h2>
+<p>The paper uses 233 county ballot orders. Paul Green drew first place
+in 121 and Rick Green in 112. The estimate for Paul’s vote share is
++19.15 percentage points without covariates and +19.44 with them
+(reported SE 0.73 for each). The unit in this two-candidate regression
+is the county. A rough scale check is possible even without the files.
+If the within-arm standard deviation of county shares were 5.6 points in
+both arms, the standard error of an equally weighted difference of means
+would be 5.6 × √(1/121 + 1/112) = 0.73 points. That is an illustration
+with an assumed standard deviation. The actual weights and residual
+dispersion need the files. Figure 2(a) shows the distribution of vote
+shares without marking which candidate was first. <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf#page=42">Grant,
+Figure 2</a></p>
+<p>I matched three independently available sample ballots to the county
+returns. These examples were chosen by availability. Bexar is especially
+informative because the second-listed candidate still won the
+county.</p>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+<col style="width: 22%" />
+</colgroup>
+<thead>
+<tr>
+<th>County</th>
+<th>Order on sample ballot</th>
+<th style="text-align: right;">Paul votes</th>
+<th style="text-align: right;">Rick votes</th>
+<th style="text-align: right;">Paul share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a
+href="https://www.mysanantonio.com/file/149/8/1498-G_Sample_Ballot_REP.pdf">Bexar</a></td>
+<td>Rick, Paul</td>
+<td style="text-align: right;">50,917</td>
+<td style="text-align: right;">49,744</td>
+<td style="text-align: right;">50.58%</td>
+</tr>
+<tr>
+<td><a
+href="https://www.tarrantcountytx.gov/content/dam/main/elections/2016/PM16/Sample_Ballots/PM16_Sample_Rep.pdf">Tarrant</a></td>
+<td>Paul, Rick</td>
+<td style="text-align: right;">82,097</td>
+<td style="text-align: right;">74,115</td>
+<td style="text-align: right;">52.55%</td>
+</tr>
+<tr>
+<td><a
+href="https://www.tomgreencountytx.gov/upload/page/0091/docs/20160301_contest.pdf">Tom
+Green</a></td>
+<td>Rick, Paul</td>
+<td style="text-align: right;">4,135</td>
+<td style="text-align: right;">8,212</td>
+<td style="text-align: right;">33.49%</td>
+</tr>
+</tbody>
+</table>
+<p>In the statewide file, 240 counties had at least 100 votes in this
+contest. Only 10 of the 240 gave Paul between 48% and 52%, inclusive.
+That reproduces the conspicuous scarcity of close counties without using
+Grant’s ballot-order file. It cannot say why the distribution has that
+shape. <a
+href="https://github.com/openelections/openelections-data-tx/blob/4ca4f24333d40c39ffb510b1c816f65d72375915/2016/20160301__tx__republican__primary__county.csv">2016
+county returns</a></p>
+<h2 id="how-much-did-the-two-campaigns-spend">How much did the two
+campaigns spend?</h2>
+<p>From January 1, 2015, through the March 1, 2016, Republican primary,
+the two candidates reported <strong>$825,114.48 in itemized payments
+from political contributions</strong> on Schedule F1. This is a sum of
+dated payments from candidate accounts. It includes campaign operations
+and reimbursements as well as voter outreach. The incumbent also held
+office during this window. The two candidates received 2,069,319 votes
+between them, or about <strong>40 cents in payments per vote
+cast</strong>. This ratio measures the scale of the campaigns.
+Individual voters could have received several mailings or seen neither
+candidate’s advertising. <a
+href="https://www.ethics.texas.gov/data-reports/campaign-finance/">Texas
+Ethics Commission data</a> · <a
+href="green_primary_payments.csv">Itemized payments</a> · <a
+href="https://elections.texastribune.org/2016/tx-supreme-court/">Election
+returns, Place 5</a></p>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 28%" />
+<col style="width: 28%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Dates of payments, inclusive</th>
+<th style="text-align: right;">Paul Green</th>
+<th style="text-align: right;">Rick Green</th>
+<th>TEC report IDs, Paul / Rick</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jan 1–Jun 30, 2015</td>
+<td style="text-align: right;">$21,490.09</td>
+<td style="text-align: right;">—</td>
+<td>100259775 / no report in this window</td>
+</tr>
+<tr>
+<td>Jul 1–Dec 31, 2015</td>
+<td style="text-align: right;">$116,730.00</td>
+<td style="text-align: right;">$10,849.33</td>
+<td>100264013 / 100613132</td>
+</tr>
+<tr>
+<td>Jan 1–21, 2016</td>
+<td style="text-align: right;">$49,446.60</td>
+<td style="text-align: right;">$47,745.60</td>
+<td>100615831 / 100619145</td>
+</tr>
+<tr>
+<td>Jan 22–Feb 20, 2016</td>
+<td style="text-align: right;">$440,048.11</td>
+<td style="text-align: right;">$68,330.02</td>
+<td>100621420 / 100625289</td>
+</tr>
+<tr>
+<td>Feb 21–Mar 1, 2016</td>
+<td style="text-align: right;">$24,664.85</td>
+<td style="text-align: right;">$45,809.88</td>
+<td>100626023 / 100640053, filtered by payment date</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>$652,379.65</strong></td>
+<td style="text-align: right;"><strong>$172,734.83</strong></td>
+<td><strong>$825,114.48 combined</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Paul’s two payments to KAP Print for direct mail were
+<strong>$220,306</strong> on February 2 and <strong>$66,293.81</strong>
+on February 11. His campaign also paid Anthem Media
+<strong>$50,000</strong> on February 2 and <strong>$50,000</strong> on
+February 8 for campaign advertising. Rick’s campaign paid Light Studios
+<strong>$36,000</strong> for four video-production or editing entries
+between January 18 and March 1. The filing identifies the vendors and
+purposes. Copies delivered, content, audience, recognition and
+county-level exposure remain unknown. <a
+href="green_primary_payments.csv">Payment records</a></p>
+<p><strong>A broader accounting measure.</strong> Summing the reported
+political-expenditure totals for complete periods, then adding dated
+expenditures through March 1 from the July filings, yields
+<strong>$726,129.66 for Paul and $179,016.45 for Rick</strong>, or
+<strong>$905,146.11</strong>. The July filings have zero unitemized
+expenditures for both candidates. This broader measure includes unpaid
+obligations, card transactions and personal-fund expenditures. Paul
+reported a $15,010 Anthem Media obligation on February 19 and a matching
+$15,010 payment on February 22. For that reason the broader sum can
+count the same purchase twice. The January–March 1, 2016, Schedule F1
+subtotal alone was $676,045.06. <a
+href="https://www.ethics.texas.gov/data-reports/campaign-finance/search/">TEC
+report search</a></p>
+<p><strong>Outside spending.</strong> In report 100625868, the Texas
+Association of REALTORS Political Action Committee identified
+<strong>$19,000</strong> specifically for Paul Green across five entries
+for a mailer, web ads and a website on February 24–25. These entries
+also appear in earlier filings and are counted once here. Texas
+Bipartisan Justice Committee report 100621968 lists
+<strong>$22,548.48</strong> for printing a mailer supporting a slate of
+six candidates that included Paul. The filing does not allocate the cost
+among them. Another committee, Christian Attorneys’ for Texans PAC,
+reported <strong>$1,153.85</strong> of political advertising naming
+Richard Green (report 100623711). These are examples. A comprehensive,
+race-specific outside-spending total would require allocating shared ads
+and distinguishing independent expenditures from contributions to the
+candidates. The Brennan Center’s $341,130 Texas television estimate was
+for Michael Massengale’s separate Place 3 race. <a
+href="https://www.ethics.texas.gov/data-reports/campaign-finance/">TEC
+data and reporting schedules</a> · <a
+href="https://www.brennancenter.org/our-work/research-reports/buying-time-2016-texas">Brennan
+Center media tracking</a></p>
+<p><strong>Extraction.</strong> In the TEC public CSV database, Paul’s
+filer ID is 00024953 and Richard A. Green Jr.’s is 00036491. Use current
+reports (infoOnlyFlag = N), select Schedule F1 from the expenditure
+files, and filter the transaction dates from 20150101 to 20160301
+inclusive. The March 1 cutoff falls inside the July semiannual filing.
+Summing all expenditure schedules plus the cover-sheet unitemized amount
+reproduced each of the nine complete report totals. The corrected 8-day
+filing for Rick replaces two earlier versions. For outside expenditures,
+cand.csv identifies candidates named on a transaction, sometimes several
+per transaction. <a
+href="https://www.ethics.texas.gov/data-reports/campaign-finance/">TEC
+database</a></p>
+<h2 id="spending-in-the-other-two-supreme-court-primaries">Spending in
+the other two Supreme Court primaries</h2>
+<p>All three seats had two Republican candidates on the same statewide
+ballot on March 1, 2016. Using the same January 1, 2015, start, March 1
+cutoff, and Schedule F1 payment measure, the Green race ranked third of
+three in total spending. Challenger spending varied considerably. Rick
+Green spent about $173,000, compared with $637,000 for Michael
+Massengale and $4,330 for Joe Pool. <a
+href="https://www.ethics.texas.gov/data-reports/campaign-finance/">Texas
+Ethics Commission database</a> · <a
+href="https://elections.texastribune.org/2016/tx-supreme-court/">Results
+by seat</a></p>
+<table>
+<colgroup>
+<col style="width: 15%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+<col style="width: 21%" />
+</colgroup>
+<thead>
+<tr>
+<th>Seat</th>
+<th style="text-align: right;">Incumbent payments</th>
+<th style="text-align: right;">Challenger payments</th>
+<th style="text-align: right;">Combined</th>
+<th style="text-align: right;">Per vote in that contest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Place 3</td>
+<td style="text-align: right;">Debra Lehrmann $694,798.30</td>
+<td style="text-align: right;">Michael Massengale $636,994.50</td>
+<td style="text-align: right;">$1,331,792.80</td>
+<td style="text-align: right;">$0.62</td>
+</tr>
+<tr>
+<td>Place 5</td>
+<td style="text-align: right;">Paul Green $652,379.65</td>
+<td style="text-align: right;">Rick Green $172,734.83</td>
+<td style="text-align: right;">$825,114.48</td>
+<td style="text-align: right;">$0.40</td>
+</tr>
+<tr>
+<td>Place 9</td>
+<td style="text-align: right;">Eva Guzman $963,883.41</td>
+<td style="text-align: right;">Joe Pool $4,330.00</td>
+<td style="text-align: right;">$968,213.41</td>
+<td style="text-align: right;">$0.45</td>
+</tr>
+</tbody>
+</table>
+<p>For Place 3, the filer IDs were 00041325 and 00066825 for Lehrmann
+and 00065777 and 00080068 for Massengale. I excluded Massengale’s
+$106,240.97 transfer between his own accounts (expenditure ID
+102803441). For Place 9, the IDs were 00040421 and 00042205 for Guzman
+and 00068006 for Pool. The totals exclude independent groups. Vote
+denominators were 2,164,746 for Place 3, 2,069,319 for Place 5 and
+2,143,384 for Place 9. For comparison, Texas recorded 2,836,488 votes
+for president in the same Republican primary. Place 5 drew 27.0% fewer
+votes. That gap gives context for participation in the judicial race. It
+leaves the knowledge of those who did vote unmeasured. <a
+href="https://www.ethics.texas.gov/data-reports/campaign-finance/search/">TEC
+report search</a> · <a
+href="https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf">Federal
+Election Commission presidential returns</a></p>
+<h2
+id="a-county-level-check-using-the-2014-railroad-commissioner-race">A
+county-level check using the 2014 railroad commissioner race</h2>
+<p>From this directory run <code>Rscript check.R</code>. Base R
+downloads the two pinned public inputs if needed. The script retains the
+244 counties with a complete permutation of the four candidates. The
+source has a missing rank for one candidate in Cottle County. The
+outcome for each county is the vote share of its first-listed candidate
+minus that of its last-listed candidate. The regression accounts for
+which candidates occupied those two slots. Each county has equal weight.
+Grant instead estimated candidate equations jointly and weighted by a
+function of votes cast. The specifications answer related questions and
+need not produce identical coefficients. <a
+href="https://github.com/sheridanlgrant/targetedordertest/blob/5da15067acbb4d5d5ed128b94874819c8cdabfa6/R/data.R">Rank
+records</a> · <a
+href="https://github.com/openelections/openelections-data-tx/blob/4ca4f24333d40c39ffb510b1c816f65d72375915/2014/20140304__tx__primary__county.csv">2014
+county returns</a></p>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 40%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr>
+<th>First versus last, Republican railroad commissioner</th>
+<th style="text-align: right;">Estimate</th>
+<th>Uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Grant, Table 5, weighted estimate without demographic controls</td>
+<td style="text-align: right;">+3.90 pp</td>
+<td>Reported median SE 0.60</td>
+</tr>
+<tr>
+<td>Grant, Table 5, with controls</td>
+<td style="text-align: right;">+3.83 pp</td>
+<td>Reported median SE 0.59</td>
+</tr>
+<tr>
+<td>Public-data check, one observation per county</td>
+<td style="text-align: right;">+4.78 pp</td>
+<td>Heteroskedasticity-robust HC2 SE 0.70</td>
+</tr>
+<tr>
+<td>Same check, drop one county at a time</td>
+<td style="text-align: right;">+4.57 to +4.93 pp</td>
+<td>Range across 244 omissions</td>
+</tr>
+</tbody>
+</table>
+<p>With 9,999 draws and a fixed seed, zero draws were as extreme as the
+observed statistic in either of two tests. The Monte Carlo p-value with
+a plus-one correction is 0.0001 for each. The first test imposes zero
+first-versus-last effect and flips whole-county residual signs,
+recomputing a robust studentized statistic each time. The second
+shuffles complete four-candidate orders across counties and tests a
+sharp null of no effect for any candidate. It is valid if orders are
+exchangeable across counties conditional on their observed frequencies.
+Systematic assignment of particular orders to particular kinds of
+counties would invalidate that assumption. The wild bootstrap addresses
+sampling uncertainty under the regression assumptions. Neither
+calculation eliminates confounding from a biased draw.</p>
+<p>For the two-candidate judicial races, start with two lists of county
+shares, equal-weight and Grant-weight estimates, robust intervals, and
+leave-one-county-out results. Replay the county draws under a supported
+assignment mechanism. Conditional on independent fair two-name draws and
+the observed count, exchange the first-place labels across counties,
+preserving the counts. Check whether ballot-source verification, missing
+orders, or geographic imbalance explain the result. Grant flags the 2016
+race as an example identified by a campaign after the election. Even
+credible inference within that race leaves its selection as an outlier
+relevant to generalization. <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf">Grant,
+footnote 8 and Tables 4–5</a></p>
+</body>
+</html>

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Mail ballots and turnout</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 58em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<h1 id="how-many-extra-ballots-does-mail-voting-bring">How many extra
+ballots does mail voting bring?</h1>
+<p>Mailing every registered voter a ballot can save a trip for someone
+who would have voted anyway. In the March 2020 Los Angeles County
+primary, the estimated share of ballots cast by mail rose <strong>15.0
+percentage points</strong> in districts that introduced automatic
+delivery. Turnout rose <strong>2.4 points</strong> among registrants.
+Both sets of districts had access to the county’s vote centers. Across
+several US studies of general elections, automatic delivery raised
+turnout by a few points on average. Larger gains appear where the reform
+changed more for voters. Turnout sometimes fell where a mail ballot
+replaced a familiar polling place. <a
+href="https://authors.library.caltech.edu/api/records/ygabz-cmz90/files/Supp_Universal%20Mail%20Ballot%20Delivery.pdf/content">Alvarez
+and Li, supplementary Tables SI.5–6</a> · <a
+href="vote_choice_estimates.html">Study-by-study evidence and
+notes</a></p>
+<h2 id="what-changed-for-the-voter">What changed for the voter?</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Policy and election</th>
+<th>Estimated change in turnout</th>
+<th>What the comparison counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Washington counties, 1996–2010</td>
+<td><strong>+2.6 points</strong> in presidential elections and
+<strong>+3.3</strong> in midterms</td>
+<td>Per 100 registered voters, including those who already received
+absentee ballots. The authors compare changes as counties adopted
+all-mail elections at different times. <a
+href="https://www.eac.gov/sites/default/files/document_library/files/Identifying.the_.effect.of_.all_.mail_.elections.on_.turnout.pdf#page=9">Gerber,
+Huber and Hill, Table 3</a></td>
+</tr>
+<tr>
+<td>California, Utah and Washington counties, 1996–2018</td>
+<td><strong>+2.2 points</strong></td>
+<td>Per 100 voting-age citizens. In California alone, mail ballots’
+share of votes cast rose <strong>15.7 points</strong>. The published
+code restricts that second estimate to California’s 58 counties. <a
+href="https://doi.org/10.1073/pnas.2007249117">Thompson et al., Table
+3</a> · <a
+href="https://github.com/stanford-dpl/vbm/blob/master/code/make_participation_table.do#L52-L60">Table
+code</a></td>
+</tr>
+<tr>
+<td>US county comparisons</td>
+<td><strong>+2.9 points</strong> per 100 voting-age citizens in 2004–18.
+Estimates for 2020 include <strong>+2.6</strong> per 100 voting-age
+adults and <strong>+5.6</strong> per 100 registrants.</td>
+<td>The 2020 estimates use different comparison counties and
+denominators. The 5.6-point estimate falls to 3.6 when the authors match
+counties. <a href="https://doi.org/10.1126/sciadv.abc7685">Barber and
+Holbein, Figure 2</a> · <a
+href="https://doi.org/10.1089/elj.2021.0015">Amlani and Collitt, Table
+2</a> · <a href="https://doi.org/10.1177/20531680221089197">McGhee,
+Paluch and Romero, Figure 3 and Table 1</a></td>
+</tr>
+<tr>
+<td>Colorado statewide reform, first general election in 2014</td>
+<td><strong>+8.1 points</strong> among people registered before
+2010</td>
+<td>Compared with voters in other states matched on age and previous
+voting. Colorado also introduced vote centers, drop-off options and
+same-day registration. The estimate covers the package in one adopting
+state. <a
+href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9756790/">Bonica et al.,
+Table 1</a></td>
+</tr>
+<tr>
+<td>Small California precincts assigned to mail voting</td>
+<td><strong>−2.8 points</strong> in the 2000 general election and
+<strong>−2.6</strong> in 2002. Across seven local special elections the
+mean difference was <strong>+7.6</strong>.</td>
+<td>The general-election estimates compare matched precincts. The
+special-election comparisons are unadjusted. The assigned voters lost
+their ordinary precinct polling place. <a
+href="https://doi.org/10.1093/pan/mpm014">Kousser and Mullin, Tables 2
+and 4</a></td>
+</tr>
+</tbody>
+</table>
+<p>Bergman and Yates followed California registrants across four
+elections. Their estimated turnout <strong>odds ratio was 0.868</strong>
+under mail-only assignment. At a hypothetical 50% baseline turnout, that
+odds ratio implies 46.5% turnout, a decline of 3.5 points. A claim that
+turnout fell by 13.2 percentage points would misread the units. <a
+href="https://doi.org/10.1089/elj.2010.0079">Bergman and Yates</a></p>
+<p>These estimates share data as well as research questions. Thompson
+and colleagues took their Washington turnout data directly from Gerber
+and colleagues. Several national analyses also cover the same counties
+and elections. Their agreement shows how results change under different
+comparisons. Counting each paper as an independent repetition would give
+those elections too much weight. An additional limit is that counties
+chose when to adopt. If turnout was already rising faster in adopting
+counties, the counterfactual depends on how researchers account for
+those trends. <a
+href="https://github.com/stanford-dpl/vbm/blob/master/code/prep_participation_tables.do">Thompson
+data preparation</a> · <a
+href="https://doi.org/10.1177/20531680221089197">McGhee et al., Figure 1
+and note 7</a></p>
+<h2 id="when-is-a-double-digit-turnout-effect-credible">When is a
+double-digit turnout effect credible?</h2>
+<p>Colorado provides the strongest reason to avoid treating a few points
+as a ceiling. In the published subgroup analysis, estimated turnout rose
+<strong>2.94 points</strong> among people who voted absentee in 2010 and
+<strong>17.54 points</strong> among everyone else. The latter group
+includes both in-person voters and people who sat out the 2010 election.
+It had more opportunity to adopt a new method and included people with
+more room for turnout to rise. The comparison groups differ in voting
+history, and the subgroup models differ from the matching model used for
+the statewide headline. One cannot attribute the difference between
+17.54 and 2.94 solely to the inconvenience of a trip. <a
+href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9756790/">Bonica et al.,
+Tables 1 and A3</a></p>
+<p>Oregon illustrates a different reason an estimate can look large.
+Southwell and Burchett estimated <strong>+10.17 points</strong> from a
+statewide series with just three mail elections. Gronke and Miller
+reconstructed the series, found <strong>+8.63</strong> in a simple
+regression for the original period, and <strong>+2.53</strong> after
+allowing neighboring elections to have correlated errors. Extending the
+latter analysis through 2010 yielded <strong>+2.33 points</strong>
+(standard error 2.71). In a Basalt, Colorado, primary, raw turnout was
+one point higher on the all-mail side of a county boundary. Accounting
+for substantial differences in prior turnout and other characteristics
+gave <strong>−5.9 points</strong> (95% interval −9.1 to −2.7). <a
+href="https://doi.org/10.1177/1532673X00028001004">Southwell and
+Burchett</a> · <a href="https://doi.org/10.1177/1532673X12457809">Gronke
+and Miller, Table 1</a> · <a
+href="https://titiunik.github.io/files/publications/KeeleTitiunik2018-CESifo.pdf#page=16">Keele
+and Titiunik, Tables 1–2</a></p>
+<h2 id="voting-method-timing-and-candidate-choice">Voting method, timing
+and candidate choice</h2>
+<p>Texas offers an unusually clear accounting. At age 65, voters became
+eligible to <strong>request</strong> an absentee ballot without giving
+an excuse. In 2020, compared with 64-year-olds, absentee voting rose
+<strong>9.50 points</strong>, early in-person voting fell
+<strong>8.81</strong>, and Election Day in-person voting fell
+<strong>0.67</strong>. All three estimates use the same voter-file
+population. They sum to the estimated <strong>0.02-point</strong> change
+in turnout. Voters on both sides of the age cutoff still had to apply
+for an absentee ballot. Los Angeles offers the parallel result for
+automatic delivery. Among registrants who had yet to opt into permanent
+absentee voting, automatic delivery raised turnout <strong>3.2
+points</strong> and the mail share of ballots cast <strong>26.1
+points</strong>. <a
+href="https://dthompson.scholar.ss.ucla.edu/wp-content/uploads/sites/19/2022/01/Yoder_et_al_Science_Advances_2021.pdf#page=4">Yoder
+et al., Table 1</a> · <a
+href="https://authors.library.caltech.edu/api/records/ygabz-cmz90/files/Supp_Universal%20Mail%20Ballot%20Delivery.pdf/content">Alvarez
+and Li, Tables SI.5–6</a></p>
+<p>Two papers involving <strong>Neil Malhotra</strong> answer distinct
+questions. In San Mateo County, Michelson, Malhotra and colleagues
+randomly gave 10,000 permanent absentee registrants a prepaid return
+envelope with special instructions. Turnout was <strong>74.8%</strong>
+with the new envelope and <strong>75.0%</strong> with the standard one.
+Mail voting fell 1.6 points and in-person voting rose 1.4 points.
+Everyone already received a ballot. The experiment changed its return
+envelope and postage. <a
+href="https://www.columbia.edu/~ajc2241/final_stamp.pdf">Michelson et
+al., Table 2</a></p>
+<p>Meredith and Malhotra examined the <strong>2008 California
+presidential primary</strong>. John Edwards and Rudy Giuliani withdrew
+six days before election day. Voters who had already returned a ballot
+could no longer act on that news. The authors used assignment to a
+mail-only precinct to estimate the effect among voters whose voting
+method changed because of that assignment. They estimated <strong>3.8
+points more of the Democratic vote for Edwards</strong> (standard error
+0.5) and <strong>3.2 points more of the Republican vote for
+Giuliani</strong> (standard error 0.5). Footnote 22 reports a small
+turnout decline without giving its magnitude. The candidate-share
+results show that the timing of a binding choice matters when the
+available information changes. <a
+href="https://doi.org/10.1089/elj.2010.0088">Meredith and Malhotra,
+Tables 1–2 and footnote 22</a></p>
+<h2 id="two-reasons-the-same-ten-points-can-surprise">Two reasons the
+same ten points can surprise</h2>
+<p>For turnout, ask what it would take to produce ten additional ballots
+per hundred people assigned. A ballot in the mailbox can spare a request
+or a trip. Changing “vote” to “be a voter” removes neither obstacle. The
+original California wording experiment nevertheless reported
+<strong>13.7 points</strong>, from 81.8% to 95.5%, closing three
+quarters of the available gap. That estimate came from 88 people, and a
+larger preregistered replication found no turnout benefit. The mail
+estimates put the magnitude of the original claim in perspective while
+preserving the differences between the people studied and the obstacles
+they faced. <a
+href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3150938/">Bryan et al.,
+Figure 1</a> · <a
+href="https://www.cambridge.org/core/journals/behavioural-public-policy/article/abs/voting-behavior-is-unaffected-by-subtle-linguistic-cues-evidence-from-a-psychologically-authentic-replication/7CA9BE69C3213D5030A2BD11A5C53450">Gerber,
+Huber and Fang</a></p>
+<p>For candidate choice, ask whether voters had a preference and could
+identify the candidate who expressed it. The Texas <strong>Green versus
+Green</strong> ballot lottery moved Paul Green’s vote share by
+<strong>19.44 points</strong>. A voter already participating could have
+marked the first Green to break a tie or mistakenly marked the wrong
+Green despite a settled preference. A party label, distinct names and
+familiarity with the race can make the intended choice easier to
+identify. Stronger evidence of a preference reversal would establish
+whom voters favored beforehand, whether they recognized the candidates
+and how the incidental cue changed their behavior by election day. <a
+href="https://statmodeling.stat.columbia.edu/wp-content/uploads/2017/11/ballot-order.pdf#page=42">Grant,
+Figure 2</a></p>
+</body>
+</html>

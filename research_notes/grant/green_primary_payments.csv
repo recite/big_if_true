@@ -1,0 +1,666 @@
+candidate,report_id,expenditure_id,date,payee,reported_purpose,amount_usd
+Paul Green,100259775,102589545,20150101,Sharezen,Officeholder campaign airplane scheduling service,10.34
+Paul Green,100259775,102589468,20150105,Iron Works,Chambers event,64.74
+Paul Green,100259775,102589517,20150110,Market Street Garage,Parking for political event,15.00
+Paul Green,100259775,102589539,20150110,Perry's Steakhouse & Grille,Political event,133.57
+Paul Green,100259775,102589527,20150112,Onstar Calling Services,Officeholder car phone service,32.36
+Paul Green,100259775,102589547,20150127,Sharezen,Officeholder campaign airplane scheduling service,9.70
+Paul Green,100259775,102589528,20150212,Onstar Calling Services,Officeholder car phone service,32.36
+Paul Green,100259775,102589552,20150227,Sharezen,Officeholder campaign airplane scheduling service,9.64
+Paul Green,100259775,102589467,20150302,Crowne Plaza Hotel,State Bar Litigation Council Meeting,14.99
+Paul Green,100259775,102661337,20150303,Crystal Watson - Hale Digisweets,Website Creation,4500.00
+Paul Green,100259775,102589501,20150309,Kappa Alpha Order,Donation,100.00
+Paul Green,100259775,102589530,20150312,Onstar Calling Services,Officeholder car phone service,32.36
+Paul Green,100259775,102589559,20150312,USPS,Officeholder postage stamps,9.80
+Paul Green,100259775,102661328,20150312,Bluehost Inc.,Website Registration,1448.76
+Paul Green,100259775,102589505,20150318,La Posada Hotel,State Bar Litigation Council Meeting,183.15
+Paul Green,100259775,102589540,20150320,San Antonio Bar Association,Bar dues,150.00
+Paul Green,100259775,102589524,20150326,McAfee Intel Security,Officeholder anti-virus software,86.59
+Paul Green,100259775,102589554,20150327,Sharezen,Officeholder campaign airplane scheduling service,9.63
+Paul Green,100259775,102661329,20150406,Downtown Station,PO Box Rental,132.00
+Paul Green,100259775,102589531,20150412,Onstar Calling Services,Officeholder car phone service,32.36
+Paul Green,100259775,102589459,20150415,Chase Bank,Late fee,39.00
+Paul Green,100259775,102589462,20150417,Chase Bank,Interest expense,7.07
+Paul Green,100259775,102589458,20150422,"Apple Store, Northstar",Replacement of officeholder iPad,377.79
+Paul Green,100259775,102613649,20150427,Sharezen,Officeholder campaign airplane scheduling service,9.93
+Paul Green,100259775,102589507,20150428,Lavaca Teppan,Chambers event,78.74
+Paul Green,100259775,102661316,20150430,Loeffler  Creative,Graphic Design,493.00
+Paul Green,100259775,102589499,20150501,JW Marriott Austin,Parking for political event,23.00
+Paul Green,100259775,102589455,20150507,Ampco Parking,Parking for political event,12.00
+Paul Green,100259775,102589511,20150507,LAZ Parking,Parking for political event,10.00
+Paul Green,100259775,102589533,20150512,Onstar Calling Services,Officeholder car phone service,32.36
+Paul Green,100259775,102661327,20150515,Catch Digital Strategy,Anedot Setup,62.50
+Paul Green,100259775,102661335,20150515,Capitol Rubber Stamp,Office Supplies,18.40
+Paul Green,100259775,102661338,20150517,Anedot,Merchant Fees,0.33
+Paul Green,100259775,102589465,20150518,Chase Bank,Interest expense,12.78
+Paul Green,100259775,102661317,20150518,"Thomas Graphics, Inc.",Printing,715.00
+Paul Green,100259775,102661319,20150518,USPS,Postage,817.04
+Paul Green,100259775,102661320,20150518,Lilly & Company,Email Broadcast Invitations,75.00
+Paul Green,100259775,102661326,20150518,"Thomas Graphics, Inc.",Printing Letterhead and Envelopes,692.00
+Paul Green,100259775,102661339,20150518,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102587459,20150519,State Bar of Texas,Annual dues,560.00
+Paul Green,100259775,102661340,20150519,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102661341,20150519,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102661318,20150521,"Texas Mailhouse, Inc.",Lettershop,983.68
+Paul Green,100259775,102661342,20150521,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661343,20150521,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661344,20150522,Anedot,Merchant Fees,19.80
+Paul Green,100259775,102661325,20150526,FedEx,Printing Petitions,56.83
+Paul Green,100259775,102661331,20150526,Tarrant County GOP,Petition Signing Party,100.00
+Paul Green,100259775,102661345,20150526,Anedot,Merchant Fees,2.25
+Paul Green,100259775,102661346,20150526,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102587462,20150527,Sharezen,Officeholder campaign airplane scheduling software,9.68
+Paul Green,100259775,102589556,20150527,Sharezen,Officeholder campaign airplane scheduling service,9.63
+Paul Green,100259775,102661321,20150527,Lilly & Company,Email Broadcast Invitations,75.00
+Paul Green,100259775,102661332,20150527,Tarrant County GOP,Event Expense,200.00
+Paul Green,100259775,102661333,20150527,Tarrant County Blue,Donation,200.00
+Paul Green,100259775,102661347,20150528,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102661348,20150528,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661349,20150528,Anedot,Merchant Fees,19.80
+Paul Green,100259775,102661350,20150528,Anedot,Merchant Fees,0.49
+Paul Green,100259775,102661351,20150528,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102661352,20150529,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102661315,20150530,Lilly & Company,Fundraising consulting,5270.39
+Paul Green,100259775,102661322,20150530,Theresa Neal,Graphic Design,75.00
+Paul Green,100259775,102661323,20150530,Theresa Neal,Graphic Design,37.50
+Paul Green,100259775,102661324,20150530,Theresa Neal,Graphic Design,131.25
+Paul Green,100259775,102587463,20150531,TexTag,Toll tag fee replinishment,20.00
+Paul Green,100259775,102661353,20150601,Anedot,Merchant Fees,97.80
+Paul Green,100259775,102661354,20150601,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661355,20150601,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661356,20150601,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102587464,20150602,Texas Chili Parlor,Chambers luncheon,54.52
+Paul Green,100259775,102661330,20150602,Authorize.net One,Dues and Subcriptions,49.00
+Paul Green,100259775,102661357,20150602,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661358,20150602,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102661359,20150602,Anedot,Merchant Fees,2.25
+Paul Green,100259775,102661360,20150603,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661361,20150603,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102587470,20150604,Taco Cabana,Campaign meal expense,4.08
+Paul Green,100259775,102587468,20150606,SiriusXM,Officeholder car phone expense,219.22
+Paul Green,100259775,102587474,20150608,Club Humidor,Gift for supporter,137.48
+Paul Green,100259775,102661336,20150608,"Millan & Co., P.C.",Accounting Fees,1071.97
+Paul Green,100259775,102661362,20150611,Anedot,Merchant Fees,19.80
+Paul Green,100259775,102587477,20150612,Onstar Calling Services,Officeholder car phone expense,38.49
+Paul Green,100259775,102589534,20150612,Onstar Calling Services,Officeholder car phone service,32.36
+Paul Green,100259775,102661363,20150612,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102587497,20150618,Chase Bank,Interest charges,10.30
+Paul Green,100259775,102661364,20150622,Anedot,Merchant Fees,39.30
+Paul Green,100259775,102661365,20150624,Anedot,Merchant Fees,19.80
+Paul Green,100259775,102661334,20150625,Kappa Alpha Omicron,Donation,1000.00
+Paul Green,100259775,102661366,20150625,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102661367,20150626,Anedot,Merchant Fees,0.88
+Paul Green,100259775,102661368,20150626,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102661369,20150626,Anedot,Merchant Fees,10.05
+Paul Green,100259775,102661370,20150626,Anedot,Merchant Fees,2.25
+Paul Green,100259775,102661371,20150626,Anedot,Merchant Fees,19.80
+Paul Green,100259775,102661372,20150626,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102661373,20150626,Anedot,Merchant Fees,1.27
+Paul Green,100259775,102589557,20150627,Sharezen,Officeholder campaign airplane scheduling service,9.63
+Paul Green,100259775,102661374,20150629,Anedot,Merchant Fees,19.80
+Paul Green,100259775,102661375,20150629,Anedot,Merchant Fees,4.20
+Paul Green,100259775,102661376,20150629,Anedot,Merchant Fees,2.25
+Paul Green,100264013,102775151,20150701,Lilly & Company,Consulting,5000.00
+Paul Green,100264013,102775195,20150701,Headliner's Club,Campaign event,1088.16
+Paul Green,100264013,102775237,20150701,Walmart,Food for campaign event,37.40
+Paul Green,100264013,102775269,20150701,"Advanced Discovery, Inc.",Host board for event,16.24
+Paul Green,100264013,102775281,20150701,Southwest Airlines,Travel for event,288.10
+Paul Green,100264013,102775388,20150701,Uber,Taxi for campaign event,72.37
+Paul Green,100264013,102775407,20150701,ABM Parking,Parking expense,23.00
+Paul Green,100264013,102775419,20150701,Theresa Neal,Graphic design,40.59
+Paul Green,100264013,102775430,20150701,"Thomas Graphics, Inc.",Printing and reproduction expense,2220.21
+Paul Green,100264013,102775451,20150701, Texas Mailhouse,Direct mail expense,405.94
+Paul Green,100264013,102775461,20150701,USPS,Postage,951.58
+Paul Green,100264013,102775469,20150701,Southwest Airlines,Campaign travel expense,207.51
+Paul Green,100264013,102775580,20150701,Avis Budget Car Rental, Car rental,39.97
+Paul Green,100264013,102775701,20150701,Doubletree Hotel - El Paso,Lodging for campaign event,81.86
+Paul Green,100264013,102775806,20150701,Lilly & Company,Hotmail blast,108.25
+Paul Green,100264013,102775828,20150701,"Thomas Graphics, Inc.",Event invites,1584.78
+Paul Green,100264013,102775844,20150701, Texas Mailhouse,Direct mail expense,242.04
+Paul Green,100264013,102775859,20150701,USPS,Postage,580.40
+Paul Green,100264013,102775895,20150701,Capital Courier,Courier expense,4.88
+Paul Green,100264013,102775914,20150701,Lilly & Company,Mileage,326.03
+Paul Green,100264013,102775923,20150701,Theresa Neal,Graphic design,324.74
+Paul Green,100264013,102775966,20150701,"Thomas Graphics, Inc.",Event invites,1470.04
+Paul Green,100264013,102775969,20150701, Texas Mailhouse,Direct mail expense,220.44
+Paul Green,100264013,102775972,20150701,USPS,Postage,507.28
+Paul Green,100264013,102775973,20150701,"Advanced Discovery, Inc.",Host board for event,54.13
+Paul Green,100264013,102776106,20150701,Keel Systems,Database services,125.00
+Paul Green,100264013,102776151,20150701,Capital Courier,Postage and delivery,29.38
+Paul Green,100264013,102777527,20150702,Anedot, Merchant fees.,19.80
+Paul Green,100264013,102777536,20150702,Anedot, Merchant fees.,39.30
+Paul Green,100264013,102776134,20150706,"Advanced Discovery, Inc.",Host board,54.13
+Paul Green,100264013,102776168,20150709,FedEx,Postage and delivery,13.05
+Paul Green,100264013,102776537,20150709,FedEx,Petition printing,80.51
+Paul Green,100264013,102777797,20150715,Standard Coffee Company,Court coffee contribution,750.00
+Paul Green,100264013,102777540,20150717,Anedot, Merchant fees.,10.05
+Paul Green,100264013,102777819,20150722,"Millan & Co., P.C.",CPA services,214.00
+Paul Green,100264013,102671026,20150727,Paul Green,Schedule G reimbursement of political expenditures from personal funds,13215.67
+Paul Green,100264013,102738765,20150728,Chase Bank,Payment of balance due on officeholder credit card,2451.79
+Paul Green,100264013,102776085,20150729,Lilly & Company,Consulting expense,5000.00
+Paul Green,100264013,102776120,20150729,Rosewood Crescent,Campaign event,2218.34
+Paul Green,100264013,102777824,20150826,"Millan & Co., P.C.",CPA services,2311.00
+Paul Green,100264013,102776578,20150901,Keel Systems,Database services,250.00
+Paul Green,100264013,102777547,20150923,Anedot, Merchant fees.,39.30
+Paul Green,100264013,102777826,20150924,"Millan & Co., P.C.",CPA services,88.00
+Paul Green,100264013,102738851,20150925,Chase Bank,Payment of balance due of officeholder credit card,1306.17
+Paul Green,100264013,102738857,20150925,Chase Bank,Payment of balance due on officeholder credit card,5440.16
+Paul Green,100264013,102776544,20150930,Lilly & Company,Consulting,5000.00
+Paul Green,100264013,102776639,20150930,Theresa Neal,Graphic design,56.25
+Paul Green,100264013,102776652,20150930,Lilly & Company,Copying  and postage,113.52
+Paul Green,100264013,102776792,20151001,Keel Systems,Database services,250.00
+Paul Green,100264013,102776980,20151007, Texas Mailhouse,Direct mail expense,177.87
+Paul Green,100264013,102776983,20151007, Texas Mailhouse,Direct mail expense,330.95
+Paul Green,100264013,102777490,20151007,USPS,Postage,1169.35
+Paul Green,100264013,102776937,20151013,"Thomas Graphics, Inc.",Event invites,768.00
+Paul Green,100264013,102776942,20151013,"Thomas Graphics, Inc.",Event invites,1875.00
+Paul Green,100264013,102776947,20151013,"Thomas Graphics, Inc.",Event invites,1475.00
+Paul Green,100264013,102776998,20151015, Texas Mailhouse,Direct mail expense,430.01
+Paul Green,100264013,102777015,20151021,"Advanced Discovery, Inc.",Host board,16.24
+Paul Green,100264013,102777554,20151021,Anedot, Merchant fees.,4.20
+Paul Green,100264013,102777828,20151021,"Millan & Co., P.C.",CPA services,38.00
+Paul Green,100264013,102776585,20151022,Rosewood Crescent,Campaign event,600.00
+Paul Green,100264013,102777037,20151022,Rosewood Crescent,Campaign event,1115.96
+Paul Green,100264013,102777073,20151022,FedEx,Host board,56.82
+Paul Green,100264013,102738859,20151027,Chase Bank,Payment of balance due on officeholder credit card,3661.86
+Paul Green,100264013,102777091,20151027,"Advanced Discovery, Inc.",Host board for event,54.13
+Paul Green,100264013,102777115,20151027,La Griglia,Campaign event.,1568.43
+Paul Green,100264013,102777324,20151027,Hyatt Regency Houston,Campaign staff lodging,320.01
+Paul Green,100264013,102777365,20151027,Lilly & Company,Campaign staff mileage,201.25
+Paul Green,100264013,102777146,20151028,Anson 11,Email broadcast invitations,50.00
+Paul Green,100264013,102688395,20151029,Paul Green,Reimbursement of Schedule G expenses,3360.63
+Paul Green,100264013,102688433,20151029,Paul Green,Mileage reimbursement for political trip from San Antonio to Houston and return,225.40
+Paul Green,100264013,102776918,20151029,Theresa Neal,Graphic design,150.00
+Paul Green,100264013,102777167,20151029,City Club Fort Worth,Email broadcast invitations,50.00
+Paul Green,100264013,102777557,20151030,Anedot, Merchant fees.,10.05
+Paul Green,100264013,102777577,20151030,Anedot, Merchant fees.,59.10
+Paul Green,100264013,102776690,20151031,Lilly & Company,Consulting,5461.53
+Paul Green,100264013,102776896,20151031,Lilly & Company,Mileage,469.20
+Paul Green,100264013,102777082,20151031,USPS,Postage,1226.35
+Paul Green,100264013,102777240,20151101,Keel Systems,Database services,250.00
+Paul Green,100264013,102777949,20151102,Supreme Court Benevolence Fund,Charitable contribution,150.00
+Paul Green,100264013,102777582,20151106,Anedot, Merchant fees.,8.10
+Paul Green,100264013,102777833,20151113,"Millan & Co., P.C.",CPA services,76.00
+Paul Green,100264013,102778020,20151117,Republican Party of Texas,Filing fees,3750.00
+Paul Green,100264013,102777400,20151118,City Club Fort Worth,Email broadcast invitations,50.00
+Paul Green,100264013,102777954,20151120,Supreme Court Benevolence Fund,Charitable contribution,280.00
+Paul Green,100264013,102738861,20151125,Chase Bank,Payment of balance due on officeholder credit card,3535.69
+Paul Green,100264013,102777391,20151130,Theresa Neal,Graphic design,112.50
+Paul Green,100264013,102777227,20151201,Lilly & Company,Consulting,5034.03
+Paul Green,100264013,102777372,20151201,Capital Courier,Postage and delivery,15.00
+Paul Green,100264013,102777587,20151201,Anedot, Merchant fees.,14.54
+Paul Green,100264013,102777884,20151201,"KAP Strategies, LLC",Consulting,5000.00
+Paul Green,100264013,102777858,20151202,Raconteur Media Company,Internet marketing,15000.00
+Paul Green,100264013,102777607,20151203,Anedot, Merchant fees.,10.34
+Paul Green,100264013,102777651,20151206,Anedot, Merchant fees.,19.80
+Paul Green,100264013,102777835,20151210,"Millan & Co., P.C.",CPA services,925.49
+Paul Green,100264013,102777655,20151216,Anedot, Merchant fees.,12.30
+Paul Green,100264013,102777916,20151217,Linda Smith,Bonus,250.00
+Paul Green,100264013,102777933,20151217,Texas Supreme Court Historical Society,Dues,100.00
+Paul Green,100264013,102777665,20151218,Anedot, Merchant fees.,39.30
+Paul Green,100264013,102706905,20151219,Paul Green,Reimbursement to officeholder of Schedule G expenses,2028.84
+Paul Green,100264013,102777671,20151228,Anedot, Merchant fees.,39.30
+Paul Green,100264013,102777707,20151231,Anedot, Merchant fees.,132.07
+Paul Green,100615831,102818911,20160101,"KAP Strategies, LLC",Campaign consulting,5000.00
+Paul Green,100615831,102818774,20160105,USPS,Postage,2021.48
+Paul Green,100615831,102818807,20160105,Keel Systems,Database and TEC compliance services.,250.00
+Paul Green,100615831,102818818,20160105,Theresa Neal,Graphic design,112.50
+Paul Green,100615831,102818824,20160105,"Advanced Discovery, Inc.",Host board,16.24
+Paul Green,100615831,102818826,20160105,"Texas Mailhouse, Inc.",Printing lettershop,2621.03
+Paul Green,100615831,102818840,20160105,"Thomas Graphics, Inc.",Invitations,754.00
+Paul Green,100615831,102818847,20160105,USPS,Postage,259.94
+Paul Green,100615831,102818894,20160105,Lilly & Company,Fundraising consulting,5598.72
+Paul Green,100615831,102818765,20160106,The RK Group--Catering by Rosemary,  Court Christmas party.,414.49
+Paul Green,100615831,102818758,20160108,Raconteur Media Company,Website and advertising,13000.00
+Paul Green,100615831,102814705,20160112,Chase Bank,Payment for political expenses on officeholder credit card,1028.25
+Paul Green,100615831,102818939,20160119,"Millan & Co., P.C.",CPA services,711.98
+Paul Green,100615831,102818955,20160119,Perception Insight,Telephone survey,15705.00
+Paul Green,100615831,102818775,20160120,USPS,Postage,830.41
+Paul Green,100615831,102818934,20160121,KAP Print,Tarrant County event,425.00
+Paul Green,100615831,102818971,20160121,Anedot,Merchant fees,697.56
+Paul Green,100621420,102840749,20160125,Raconteur Media Company,Website expense,11300.00
+Paul Green,100621420,102840672,20160128,"KAP Strategies, LLC",Campaign consulting,5000.00
+Paul Green,100621420,102840828,20160129,Anedot,Merchant account fees,796.80
+Paul Green,100621420,102840346,20160201,KAP Print,Rally sign,394.88
+Paul Green,100621420,102840354,20160202,Raconteur Media Company,Digital advertising,15000.00
+Paul Green,100621420,102840362,20160202,Anthem Media,Campaign advertising,50000.00
+Paul Green,100621420,102840654,20160202,IBC Bank,Wire fee,25.00
+Paul Green,100621420,102840707,20160202,KAP Print,Direct mail expense,220306.00
+Paul Green,100621420,102822387,20160203,Chase Bank,Payment on officeholder credit card for political expenses,100.00
+Paul Green,100621420,102840927,20160203,Keel Systems,Database management an compliance services,250.00
+Paul Green,100621420,102840937,20160203,City Club Fort Worth,Campaign event,1761.75
+Paul Green,100621420,102840953,20160203,Theresa Neal,Graphic design,393.75
+Paul Green,100621420,102840959,20160203,"Advanced Discovery, Inc.",Host boards,70.37
+Paul Green,100621420,102840966,20160203,American Airlines,Campaign airfare,468.11
+Paul Green,100621420,102840968,20160203,American Airlines,Campaign airfare,460.20
+Paul Green,100621420,102841028,20160203,ABM Parking,Airport parking,23.00
+Paul Green,100621420,102841037,20160203,Thrifty Car Rental,Car rental,132.62
+Paul Green,100621420,102841048,20160203,"Thomas Graphics, Inc.", Invitation printing,2332.00
+Paul Green,100621420,102841058,20160203,"Texas Mailhouse, Inc.",Direct mailing,328.54
+Paul Green,100621420,102841083,20160203,USPS,Campaign postage,277.43
+Paul Green,100621420,102841118,20160203,FedEx,Campaign delivery,33.12
+Paul Green,100621420,102841172,20160203,Lilly & Company,Fundraising consulting,881.98
+Paul Green,100621420,102841176,20160203,Southwest Airlines,Campaign airfare,399.96
+Paul Green,100621420,102840656,20160204,IBC Bank,Wire fee,25.00
+Paul Green,100621420,102840697,20160204,"KAP Strategies, LLC",Campaign consulting,168.66
+Paul Green,100621420,102840363,20160208,Anthem Media,Campaign advertising,50000.00
+Paul Green,100621420,102840658,20160208,IBC Bank,Wire fee,25.00
+Paul Green,100621420,102840660,20160211,IBC Bank,Wire fee,25.00
+Paul Green,100621420,102840717,20160211,KAP Print,Direct mail expense,66293.81
+Paul Green,100621420,102840741,20160215,KAP Print,Direct mail expense,1000.00
+Paul Green,100621420,102840616,20160216,KAP Print,Campaign advertising,826.88
+Paul Green,100621420,102840640,20160217,Raconteur Media Company,Campaign advertising,10000.00
+Paul Green,100621420,102840836,20160220,Anedot,Merchant account fees,948.25
+Paul Green,100626023,102938021,20160222,Anthem Media, Advertising,15010.00
+Paul Green,100626023,102938025,20160222,IBC Bank,Wire fees,25.00
+Paul Green,100626023,102938305,20160222,IBC Bank,Merchant fees,39.30
+Paul Green,100626023,102938309,20160223,IBC Bank,Merchant fees,12.00
+Paul Green,100626023,102938314,20160226,IBC Bank,Merchant fees,55.50
+Paul Green,100626023,102938317,20160227,Anedot,Merchant fees,39.30
+Paul Green,100626023,102938323,20160229,IBC Bank,Merchant fees,29.85
+Paul Green,100626023,102938326,20160229,IBC Bank,Merchant fees,13.95
+Paul Green,100626023,102938392,20160229,"Millan & Co., P.C.",Accounting fees,434.50
+Paul Green,100626023,102945649,20160229,Lilly & Company,Fundraising consulting,5276.60
+Paul Green,100626023,102945703,20160229,Keel Systems,Database management and compliance services,250.00
+Paul Green,100626023,102945752,20160229,Theresa Neal,Graphic design,112.50
+Paul Green,100626023,102945768,20160229,Headliner's Club, Event hosting,1068.92
+Paul Green,100626023,102945807,20160229,"Advanced Discovery, Inc.",Event host board,178.62
+Paul Green,100626023,102946429,20160229,Hyatt Place Houston,Lodging for Woodlands event,240.35
+Paul Green,100626023,102946452,20160229,Southwest Airlines,Flight to Dallas event,281.96
+Paul Green,100626023,102946462,20160229,Uber,Taxi charges during Dallas event,29.60
+Paul Green,100626023,102946548,20160229,Bluehost Inc.,Website hosting,1529.87
+Paul Green,100626023,102946553,20160229,Premiere Global Services,Conference calls,15.53
+Paul Green,100626023,102946556,20160229,Capitol Courier,Courier fees,21.50
+Rick Green,100613132,102771362,20151209,Republican Party of Texas,Filing fee for primary,3750.00
+Rick Green,100613132,102771587,20151210,Anedot,Credit card fees,32.53
+Rick Green,100613132,102770651,20151211,AAA Self Storage,storage warehouse rental for supplies,178.50
+Rick Green,100613132,102771336,20151215,Ocean Graphics,Printing campaign materials,453.69
+Rick Green,100613132,102771266,20151216,Harland Checks,campaign checks,24.10
+Rick Green,100613132,102771216,20151217,Cracker Barrel,Food for campaign staff,54.54
+Rick Green,100613132,102771256,20151218,Hampton Inn,Lodging for campaign staff,131.10
+Rick Green,100613132,102771376,20151218,Shell Oil & Gas,Fuel for campaign event,16.77
+Rick Green,100613132,102771387,20151218,Shell Oil & Gas,Fuel for campaign event,33.09
+Rick Green,100613132,102771392,20151218,Shell Oil & Gas,Fuel for campaign staff,31.41
+Rick Green,100613132,102771400,20151218,UPS,Shipping,37.15
+Rick Green,100613132,102794351,20151218,Vici Media, Website design,1623.75
+Rick Green,100613132,102771185,20151221,CEFCO Food Store,Fuel to campaign event,37.79
+Rick Green,100613132,102771276,20151221,Hostgator,Website hosting,53.50
+Rick Green,100613132,102771353,20151221,Olive Garden,Food for campaign staff,56.92
+Rick Green,100613132,102771348,20151222,Office Depot,campaign office supplies,145.00
+Rick Green,100613132,102771359,20151222,Print Plus,campaign printing,24.89
+Rick Green,100613132,102771406,20151222,USPS,Shipping and postage.,294.00
+Rick Green,100613132,102771414,20151222,USPS,Shipping and postage.,146.90
+Rick Green,100613132,102771420,20151222,USPS,Shipping and postage.,90.40
+Rick Green,100613132,102771423,20151222,USPS,Shipping and postage.,11.30
+Rick Green,100613132,102771427,20151222,USPS,Shipping and postage.,101.00
+Rick Green,100613132,102771431,20151222,USPS,Shipping and postage.,30.30
+Rick Green,100613132,102771434,20151222,USPS,Shipping and postage.,50.50
+Rick Green,100613132,102771438,20151222,USPS,Shipping and postage.,60.60
+Rick Green,100613132,102771443,20151222,USPS,Shipping and postage.,80.80
+Rick Green,100613132,102771445,20151222,USPS,Shipping and postage.,30.30
+Rick Green,100613132,102771448,20151222,USPS,Shipping and postage,79.10
+Rick Green,100613132,102771449,20151222,USPS,Shipping and postage,33.90
+Rick Green,100613132,102771450,20151222,USPS,Shipping and postage,45.45
+Rick Green,100613132,102771451,20151223,USPS,Shipping and postage,10.10
+Rick Green,100613132,102771225,20151229,El Rey Grill,Food for campaign staff,100.77
+Rick Green,100613132,102771231,20151230,FaceBook,Advertising and promotion,25.00
+Rick Green,100613132,102771380,20151230,Subway,Staff food,24.90
+Rick Green,100613132,102771454,20151230,USPS,Shipping and postage,21.00
+Rick Green,100613132,102771455,20151230,Whataburger,Food for staff,27.32
+Rick Green,100613132,102771589,20151230,Anedot,Credit card fees,2022.42
+Rick Green,100613132,102771201,20151231,Chicken Express,Food for campaign staff,50.87
+Rick Green,100613132,102771244,20151231,Ashley Franks,Reimb. for travel expense to move here to work on the campaign,400.00
+Rick Green,100613132,102771395,20151231,McKenzie Taylor,Travel reimbursement to move here for campaign,400.00
+Rick Green,100613132,102771590,20151231,Anedot,Credit card fees,27.67
+Rick Green,100619145,102802569,20160102,Axiom Strategies,Consulting Fee,2500.00
+Rick Green,100619145,102802570,20160104,AAA Self Storage,Rental Storage for supplies,255.00
+Rick Green,100619145,102802571,20160104,Paul Hastings,Reimbursement for office supplies at Office Depot,94.63
+Rick Green,100619145,102802572,20160104,Macias Strategies,Consulting fee,1000.00
+Rick Green,100619145,102802573,20160104,Golden Corridor Republican Women,Lunch ticket to event,20.00
+Rick Green,100619145,102802574,20160104,Chicken Express,Campaign staff food,49.11
+Rick Green,100619145,102802575,20160104,Facebook,Promotion & Advertising,50.86
+Rick Green,100619145,102802576,20160105,Pizza Hut,Stuff Lunch Meeting,63.79
+Rick Green,100619145,102802577,20160105,Hwy 290 General Store,Fuel for event,48.00
+Rick Green,100619145,102802578,20160105,Pilot Gas,Fuel to event,30.00
+Rick Green,100619145,102802579,20160105,FaceBook,Advertising & Promotion,250.00
+Rick Green,100619145,102802580,20160105,GoDaddy.com,Website hosting & domains,68.64
+Rick Green,100619145,102815831,20160105,Cowtown Republican Women,2 luncheon tickets,50.00
+Rick Green,100619145,102816882,20160105,Mailchimp,Monthly subscription,75.00
+Rick Green,100619145,102816936,20160105,United States Postal Service, postage,5.70
+Rick Green,100619145,102816937,20160105,United States Postal Service,postage,5.70
+Rick Green,100619145,102802581,20160106,Vici Media,Website design,1623.75
+Rick Green,100619145,102815820,20160106,Asana Software,Scheduling Software,150.00
+Rick Green,100619145,102816891,20160106,P&H Equipment,Equipment rental to move campaign material,492.55
+Rick Green,100619145,102818212,20160106,Anedot,Credit Card charges,27.19
+Rick Green,100619145,102802582,20160107,Lake Conroe Area Republican Women,Payment for literature table at event,25.00
+Rick Green,100619145,102815823,20160107,Brazos Valley Republican Club,Lunch tickets for event,40.00
+Rick Green,100619145,102815853,20160107,GOTPRINT.COM,Promotional materials,306.90
+Rick Green,100619145,102816883,20160107,Mazama Coffee,Coffee for campaign staff,25.58
+Rick Green,100619145,102816933,20160107,Tarrant County Republican Party,Fee for booth & electricity at straw poll,485.00
+Rick Green,100619145,102816938,20160107,United States Postal Service,postage,11.30
+Rick Green,100619145,102802584,20160108,Axiom Strategies,Consulting fee,2500.00
+Rick Green,100619145,102815824,20160108,Buc-ee's,Fuel for staff vehicles,35.68
+Rick Green,100619145,102815825,20160108,Buc-ee's,Food for staff,111.00
+Rick Green,100619145,102815834,20160108,Facebook,Advertising,500.04
+Rick Green,100619145,102816787,20160108,Kyle Griesinger,payroll,800.00
+Rick Green,100619145,102816798,20160109,Hilton College Station,Lodging for campaign staff,160.89
+Rick Green,100619145,102815826,20160110,Buc-ee's,Food for staff,55.18
+Rick Green,100619145,102815828,20160110,Chick Fila,Food for staff,49.99
+Rick Green,100619145,102815832,20160110,Cracker Barrel,Dinner for staff,94.89
+Rick Green,100619145,102816793,20160110,Hampton Inn,Lodging for staff,106.22
+Rick Green,100619145,102816794,20160110,Hampton Inn,Lodging for campaign staff,117.52
+Rick Green,100619145,102816873,20160110,Loves Country Store,Fuel to campaign event,28.71
+Rick Green,100619145,102816876,20160110,Loves Gas Station,Fuel to campaign events,18.26
+Rick Green,100619145,102816906,20160110,Shell Oil & Gas,Fuel to campaign events,47.37
+Rick Green,100619145,102815830,20160111,Preston Cone,Payroll,2000.00
+Rick Green,100619145,102816880,20160111,Loves Gas Station,Fuel to events,28.28
+Rick Green,100619145,102815851,20160112,Ashley Franks,Fuel reimbursement for travel to events,180.06
+Rick Green,100619145,102816796,20160112,Paul Hastings,Postage for mailer,220.44
+Rick Green,100619145,102816862,20160112,Alex Lerma,Video Edit work,775.00
+Rick Green,100619145,102816901,20160112,AJ Rohrer,Reimbursement for travel expenses,400.00
+Rick Green,100619145,102816932,20160112,Sonic,Food for staff,16.95
+Rick Green,100619145,102816935,20160112,Tommy's Convenient Store & Gas,Fuel for events,41.66
+Rick Green,100619145,102816939,20160112,United States Postal Service,postage,5.70
+Rick Green,100619145,102818215,20160112,McKenzie Taylor,Reimbursement for internet expense and postage for mailer,409.93
+Rick Green,100619145,102816861,20160113,JM Engravers,Name Tags for Staff,225.00
+Rick Green,100619145,102816894,20160113,Patriot Depot,Email distribution fee,110.80
+Rick Green,100619145,102816940,20160113,United States Postal Service,postage,5.60
+Rick Green,100619145,102815822,20160114,Blue Cotton,Printing of T-shirts,747.60
+Rick Green,100619145,102815829,20160114,Chicken Express,Food for staff,7.57
+Rick Green,100619145,102816802,20160114,In-N-out Burger,Food for staff,7.63
+Rick Green,100619145,102816895,20160114,Patriot Depot,Email Distribution fee,24.95
+Rick Green,100619145,102816945,20160114,Williamson County Republican Women,3 tickets to luncheon,60.00
+Rick Green,100619145,102815827,20160115,Campo Verde,Dinner for staff,112.70
+Rick Green,100619145,102815852,20160115,Ashley Franks,Payroll,500.00
+Rick Green,100619145,102815854,20160115,Rosemary Graber,payroll,1250.00
+Rick Green,100619145,102816790,20160115,Colton Haas,payroll,750.00
+Rick Green,100619145,102816791,20160115,Colton Haas,Reimbursement for fuel for events,17.34
+Rick Green,100619145,102816797,20160115,Paul Hastings,Payroll,2000.00
+Rick Green,100619145,102816800,20160115,Matt Howerton,Payroll,1250.00
+Rick Green,100619145,102816804,20160115,In-N-out Burger,Food for Staff,7.63
+Rick Green,100619145,102816859,20160115,Evan Jaax, Payroll,750.00
+Rick Green,100619145,102816902,20160115,AJ Rohrer,Payroll,1850.00
+Rick Green,100619145,102816934,20160115,Taylor McKenzie,payroll,750.00
+Rick Green,100619145,102816941,20160115,United States Postal Service,postage,15.75
+Rick Green,100619145,102818216,20160115,Fort Bend County Republican Party,Basket of items as in kind for silent auction item to promote candidate,100.00
+Rick Green,100619145,102818213,20160116,Anedot,credit card charges,136.00
+Rick Green,100619145,102816910,20160117,Shell Oil & Gas,fuel to events,39.02
+Rick Green,100619145,102816911,20160117,Shell Oil & Gas,fuel to events,33.00
+Rick Green,100619145,102815821,20160118,Benjamin Billups,website development,1000.00
+Rick Green,100619145,102816788,20160118,Kyle Griesinger,Reimbursement for fuel to events,56.03
+Rick Green,100619145,102816792,20160118,Colton Haas,Reimbursement for fuel to events,71.50
+Rick Green,100619145,102816860,20160118,Evan Jaax,Reimbursement for food and fuel to campaign events,283.52
+Rick Green,100619145,102816864,20160118,Light Studios,Video Production & Edit Work,8000.00
+Rick Green,100619145,102816866,20160118,Macias Strategies,Campaign Consultant,1000.00
+Rick Green,100619145,102816881,20160118,Loves Gas Station,Fuel to events,15.66
+Rick Green,100619145,102816944,20160118,Valero Gas,Fuel to events,35.60
+Rick Green,100619145,102815833,20160119,Cracker Barrel,Dinner for staff,46.35
+Rick Green,100619145,102815835,20160119,FaceBook,Advertising,1.21
+Rick Green,100619145,102815836,20160119,Facebook,Advertising,754.51
+Rick Green,100619145,102815837,20160119,FaceBook,Advertising,1.24
+Rick Green,100619145,102815838,20160119,Facebook,Advertising,749.49
+Rick Green,100619145,102815839,20160119,FaceBook,Advertising,1.74
+Rick Green,100619145,102816795,20160119,Hampton Inn,Lodging for campaign staff,379.41
+Rick Green,100619145,102816898,20160119,Raceway Gas,Fuel to events,11.76
+Rick Green,100619145,102816913,20160119,Shell Oil & Gas,fuel to event,23.47
+Rick Green,100619145,102816915,20160119,Shell Oil & Gas,fuel to event,38.52
+Rick Green,100619145,102816942,20160119,United States Postal Service,postage,6.80
+Rick Green,100619145,102815840,20160120,Facebook,Advertising,748.67
+Rick Green,100619145,102815841,20160120,FaceBook,Advertising,2.09
+Rick Green,100619145,102815842,20160120,Facebook,Advertising,749.17
+Rick Green,100619145,102815843,20160120,FaceBook,Advertising,3.28
+Rick Green,100619145,102815844,20160120,Facebook,Advertising,750.94
+Rick Green,100619145,102815845,20160120,FaceBook,Advertising,749.60
+Rick Green,100619145,102815846,20160120,Facebook,Advertising,750.18
+Rick Green,100619145,102816885,20160120,Michaels Arts & Crafts,Supplies for campaign event,117.05
+Rick Green,100619145,102816886,20160120,Ocean Graphics,Printing expense,987.44
+Rick Green,100619145,102816943,20160120,United States Postal Service,postage,13.60
+Rick Green,100619145,102815847,20160121,FaceBook,Advertising,752.57
+Rick Green,100619145,102815848,20160121,Facebook,Advertising,750.58
+Rick Green,100619145,102815849,20160121,FaceBook,Advertising,750.24
+Rick Green,100619145,102815850,20160121,Facebook,Advertising,751.33
+Rick Green,100619145,102818214,20160121,Anedot,credit card charges,183.99
+Rick Green,100625289,102848733,20160122,Preston Cone,payroll,2000.00
+Rick Green,100625289,102848734,20160122,Facebook,FB advertising,750.03
+Rick Green,100625289,102848735,20160122,Starbucks,Coffee for staff,18.46
+Rick Green,100625289,102848736,20160123,HEB Gas,Fuel to events,35.67
+Rick Green,100625289,102848737,20160125,Ashley Franks,Reimbursement for fuel to events,266.11
+Rick Green,100625289,102848738,20160125,Vici Media,Website design & maintenance,6894.38
+Rick Green,100625289,102848739,20160125,Ocean Graphics,printing campaign materials,1974.88
+Rick Green,100625289,102848740,20160125,Paul Hastings,Reimbursement for postage & office supplies,189.09
+Rick Green,100625289,102848741,20160125,United States Postal Service,Postage,49.00
+Rick Green,100625289,102848742,20160125,Schlotzsky's Food,Food for staff,22.23
+Rick Green,100625289,102848743,20160125,McDonalds,Food for staff,9.95
+Rick Green,100625289,102848744,20160125,Shell Oil & Gas,Fuel to events,34.29
+Rick Green,100625289,102848745,20160125,Shell Oil & Gas,fuel to events,29.24
+Rick Green,100625289,102848750,20160125,American Airlines,Travel,133.10
+Rick Green,100625289,102848776,20160125,FaceBook,advertising,734.77
+Rick Green,100625289,102848777,20160125,Facebook,advertising,15.53
+Rick Green,100625289,102848778,20160125,FaceBook,advertising,749.64
+Rick Green,100625289,102848826,20160125,HEB Gas,Fuel to event,29.87
+Rick Green,100625289,102848833,20160125,In-N-out Burger,food for staff,59.45
+Rick Green,100625289,102848839,20160125,Jack In The Box,food for staff,21.27
+Rick Green,100625289,102848764,20160126,Dairy Queen,food,23.24
+Rick Green,100625289,102848827,20160126,Hilton Garden Inn,Lodging for staff,101.27
+Rick Green,100625289,102848770,20160127,Exxon,gas,36.41
+Rick Green,100625289,102848779,20160127,Facebook,advertising,748.77
+Rick Green,100625289,102848780,20160127,FaceBook,advertising,1.40
+Rick Green,100625289,102848900,20160127,Collin County Republican Party,In kind gift basket for silent auction,200.00
+Rick Green,100625289,102848901,20160127,Tarrant County Republican Party,In kind gift basket for silent auction,200.00
+Rick Green,100625289,102848749,20160128,Amarillo Republican Party,Staff food,50.00
+Rick Green,100625289,102848759,20160128,Chicken Express,food,12.87
+Rick Green,100625289,102848766,20160128,Donna Davidson,Legal counsel,360.00
+Rick Green,100625289,102848792,20160128,Concho Valley Republican Women,3 lunch tickets,75.00
+Rick Green,100625289,102848812,20160128,Colton Haas,Reimbursement for food and fuel to events,104.65
+Rick Green,100625289,102848882,20160128,United States Postal Service,Postage,6.80
+Rick Green,100625289,102848895,20160128,Lubbock County Republican Party,In kind gift basket to silent auction,200.00
+Rick Green,100625289,102848781,20160129,FaceBook,advertising,745.76
+Rick Green,100625289,102848782,20160129,Facebook,advertising,4.31
+Rick Green,100625289,102848811,20160129,Austin Griesinger,Reimbursement for food and fuel to events,159.11
+Rick Green,100625289,102848816,20160129,Hampton Inn,lodging for staff,136.44
+Rick Green,100625289,102848829,20160129,Home 2 Suites,Lodging for staff,142.22
+Rick Green,100625289,102848869,20160129,Sunoco Gas,Fuel to event,38.26
+Rick Green,100625289,102848880,20160129,United Airlines,Airline flights to events,676.20
+Rick Green,100625289,102848898,20160129,Potter County Republican Party,In kind gift basket to silent auction,200.00
+Rick Green,100625289,102848896,20160130,Midland County Republican Party,In kind gift basket for silent auction,200.00
+Rick Green,100625289,102848897,20160130,Tom Green County Republican Party,In kind gift basket for silent auction,200.00
+Rick Green,100625289,102848821,20160131,Paul Hastings,Reimbursement for food and fuel to events,194.81
+Rick Green,100625289,102848885,20160131,Wells Fargo Bank Charge,Bank Fee,3.00
+Rick Green,100625289,102848890,20160131,Anedot,Credit Card fees,86.67
+Rick Green,100625289,102848748,20160201,AAA Self Storage,Storage,255.00
+Rick Green,100625289,102848756,20160201,Buc-ee's,gas,28.11
+Rick Green,100625289,102848775,20160201,Exxon Gas,gas,26.70
+Rick Green,100625289,102848783,20160201,Facebook,advertising,749.30
+Rick Green,100625289,102848784,20160201,FaceBook,advertising,223.16
+Rick Green,100625289,102848785,20160201,FaceBook,advertising,1.13
+Rick Green,100625289,102848803,20160201,Ashley Franks,payroll,500.00
+Rick Green,100625289,102848808,20160201,Rosemary Graber,payroll,1250.00
+Rick Green,100625289,102848813,20160201,Colton Haas,payroll,750.00
+Rick Green,100625289,102848822,20160201,Paul Hastings,payroll,2000.00
+Rick Green,100625289,102848828,20160201,Holiday Inn,Lodging for staff,120.74
+Rick Green,100625289,102848830,20160201,Matt Howerton,payroll,1250.00
+Rick Green,100625289,102848836,20160201,Evan Jaax,payroll,750.00
+Rick Green,100625289,102848840,20160201,Jack In The Box,Food for staff,17.49
+Rick Green,100625289,102848854,20160201,Rebar 9 Restaurant,food for staff,13.65
+Rick Green,100625289,102848856,20160201,AJ Rohrer,payroll,1000.00
+Rick Green,100625289,102848857,20160201,AJ Rohrer,payroll,850.00
+Rick Green,100625289,102848858,20160201,AJ Rohrer,Reimbursement for fuel to events,82.00
+Rick Green,100625289,102848864,20160201,Sonic,food for staff,22.49
+Rick Green,100625289,102848865,20160201,Taylor McKenzie,payroll,750.00
+Rick Green,100625289,102848871,20160201,Starbucks,Coffee for staff,5.03
+Rick Green,100625289,102848873,20160201,Shell Oil & Gas,Fuel to events,36.94
+Rick Green,100625289,102848874,20160201,Shell Oil & Gas,Fuel to event,36.28
+Rick Green,100625289,102848883,20160201,United States Postal Service,postage,40.30
+Rick Green,100625289,102848899,20160201,Pearland Area Republican Club,In kind gift basket for silent auction,100.00
+Rick Green,100625289,102848746,20160202,7 Eleven,Gas,33.84
+Rick Green,100625289,102848753,20160202,Best Western,Lodging,96.60
+Rick Green,100625289,102848768,20160202,Denton County Republican Party,Advertising,400.00
+Rick Green,100625289,102848786,20160202,Facebook,advertising,746.49
+Rick Green,100625289,102848787,20160202,FaceBook,advertising,3.64
+Rick Green,100625289,102848834,20160202,In-N-out Burger,food for staff,14.07
+Rick Green,100625289,102848841,20160202,Jack In The Box,food for staff,26.46
+Rick Green,100625289,102848843,20160202,Light Studios,video editing work,8000.00
+Rick Green,100625289,102848862,20160202,StreamSend,Email marketing,12.80
+Rick Green,100625289,102848875,20160202,Shell Oil & Gas,fuel to event,34.35
+Rick Green,100625289,102848887,20160202,Which Wich Sandwich,Food for staff,34.91
+Rick Green,100625289,102848888,20160202,Whip in Gas Station,food for staff,33.08
+Rick Green,100625289,102848832,20160203,IHOP Restaurant,Late night dinner for staff after event,66.00
+Rick Green,100625289,102848855,20160203,Republican Women of Milam County,ticket to diner,50.00
+Rick Green,100625289,102848867,20160203,Texas Federation of Republican Women,Literature table at event,250.00
+Rick Green,100625289,102848788,20160204,FaceBook,advertising,748.42
+Rick Green,100625289,102848789,20160204,Facebook,advertising,2.13
+Rick Green,100625289,102848863,20160204,StreamSend,email marketing,12.80
+Rick Green,100625289,102848868,20160204,The Westin Hotel,Lodging for staff at TFRW event,154.50
+Rick Green,100625289,102848903,20160204,Republican Women of Milam County,In kind gift basket to silent auction,200.00
+Rick Green,100625289,102848790,20160205,Facebook,advertising,728.92
+Rick Green,100625289,102848791,20160205,FaceBook,advertising,21.24
+Rick Green,100625289,102848806,20160205,Glory House Catering,Catering for event,1325.12
+Rick Green,100625289,102848807,20160205,Gold Crown Valet Service,Valet parking for all guests at event,350.73
+Rick Green,100625289,102848845,20160205,Mailchimp,email distribution,150.00
+Rick Green,100625289,102848850,20160205,Panda Express,food for staff,22.41
+Rick Green,100625289,102848872,20160205,Starbucks,coffee for staff,10.07
+Rick Green,100625289,102848876,20160205,Shell Oil & Gas,Fuel to event,46.99
+Rick Green,100625289,102848881,20160205,United Cab Service,cab service,25.00
+Rick Green,100625289,102848769,20160206,Denton County Republican Party,advertising,500.00
+Rick Green,100625289,102848751,20160208,Asana Software,Scheduling software,150.00
+Rick Green,100625289,102848757,20160208,Buc-ee's,gas,13.31
+Rick Green,100625289,102848760,20160208,Comfort Inn Hotel,lodging,90.85
+Rick Green,100625289,102848767,20160208,Dennys Restaurant,food,85.13
+Rick Green,100625289,102848793,20160208,FaceBook,FB Advertising,722.61
+Rick Green,100625289,102848794,20160208,Facebook,FB Advertising,27.40
+Rick Green,100625289,102848817,20160208,Hampton Inn,Lodging for staff,438.91
+Rick Green,100625289,102848825,20160208,Hays County Republican Party,4 tickets to Reagan dinner,400.00
+Rick Green,100625289,102848851,20160208,Panda Express,food for staff,34.21
+Rick Green,100625289,102848852,20160208,Pizza Hut,food for staff,54.11
+Rick Green,100625289,102848877,20160208,Shell Oil & Gas,Fuel to events,68.33
+Rick Green,100625289,102848761,20160209,Comfort Inn Hotel,Lodging,227.13
+Rick Green,100625289,102848762,20160209,Comfort Inn Hotel,Lodging,228.63
+Rick Green,100625289,102848763,20160209,Comfort Inn Hotel,lodging,227.13
+Rick Green,100625289,102848819,20160209,Harris County Toll Road Authority,Toll road fees,37.75
+Rick Green,100625289,102848847,20160209,Navarro County Republican Party,ticket to dinner,35.00
+Rick Green,100625289,102848853,20160209,Raising Cane's Restaurant,food for staff,21.94
+Rick Green,100625289,102848891,20160209,Anedot,Credit card fees,95.00
+Rick Green,100625289,102848752,20160210,Axiom Strategies,Professional fees,2500.00
+Rick Green,100625289,102848795,20160210,Facebook,FB Advertising,709.70
+Rick Green,100625289,102848796,20160210,FaceBook,FB Advertising,40.57
+Rick Green,100625289,102848810,20160210,Grand Texan Hotel,lodging for staff,140.06
+Rick Green,100625289,102848848,20160210,Ocean Graphics,campaign materials,1281.00
+Rick Green,100625289,102848879,20160210,The Woodland Area Chamber of Commerce,Fee for literature booth,75.00
+Rick Green,100625289,102848771,20160211,Exxon,gas,36.49
+Rick Green,100625289,102848884,20160211,United States Postal Service,postage,40.80
+Rick Green,100625289,102848758,20160212,Carls Jr,Food,11.14
+Rick Green,100625289,102848765,20160212,Danwal Inc,signs,837.03
+Rick Green,100625289,102848772,20160212,Exxon,gas,34.72
+Rick Green,100625289,102848835,20160212,In-N-out Burger,Food for staff,7.79
+Rick Green,100625289,102848870,20160212,Stripes Convenient Store & Gas,Food and fuel to event,59.80
+Rick Green,100625289,102848886,20160212,Whataburger,food for staff,6.47
+Rick Green,100625289,102848804,20160215,Ashley Franks,payroll,500.00
+Rick Green,100625289,102848805,20160215,Ashley Franks,Reimbursement for food and fuel to events,152.59
+Rick Green,100625289,102848809,20160215,Rosemary Graber,payroll,1250.00
+Rick Green,100625289,102848814,20160215,Colton Haas,payroll,750.00
+Rick Green,100625289,102848815,20160215,Colton Haas,Reimbursement for food and fuel to event,60.98
+Rick Green,100625289,102848823,20160215,Paul Hastings,payroll,2000.00
+Rick Green,100625289,102848824,20160215,Paul Hastings,Reimbursement for fuel,13.70
+Rick Green,100625289,102848831,20160215,Matt Howerton,payroll,1250.00
+Rick Green,100625289,102848837,20160215,Evan Jaax,payroll,750.00
+Rick Green,100625289,102848838,20160215,Evan Jaax,Reimbursement for fuel to events,89.42
+Rick Green,100625289,102848842,20160215,Johnson County Republican Party,ticket to dinner,60.00
+Rick Green,100625289,102848846,20160215,Midland County Republican Party,tickets to dinner,107.48
+Rick Green,100625289,102848859,20160215,AJ Rohrer,payroll,850.00
+Rick Green,100625289,102848860,20160215,AJ Rohrer,payroll,1000.00
+Rick Green,100625289,102848866,20160215,Taylor McKenzie,payroll,750.00
+Rick Green,100625289,102848892,20160215,Anedot,Credit Card fees,318.44
+Rick Green,100625289,102848902,20160215,Johnson County Republican Party,In kind gift basket for silent auction,200.00
+Rick Green,100625289,102848754,20160216,Braums Restaurant,Food,14.92
+Rick Green,100625289,102848755,20160216,Brazos County Republican Party,Event expense,200.00
+Rick Green,100625289,102848773,20160216,Exxon,gas,34.43
+Rick Green,100625289,102848774,20160216,Exxon,gas,37.99
+Rick Green,100625289,102848797,20160216,FaceBook,FB Advertising,750.27
+Rick Green,100625289,102848798,20160216,Facebook,FB Advertising,750.07
+Rick Green,100625289,102848861,20160216,AJ Rohrer,Reimbursement for fuel to events,82.00
+Rick Green,100625289,102848878,20160216,Shell Oil & Gas,Fuel to events,69.78
+Rick Green,100625289,102848889,20160216,Zoes Kitchen,Food for staff,50.91
+Rick Green,100625289,102848747,20160217,7 Eleven,Gas,32.43
+Rick Green,100625289,102848799,20160217,FaceBook,FB Advertising,750.13
+Rick Green,100625289,102848818,20160217,Hampton Inn,Lodging for staff,117.21
+Rick Green,100625289,102848800,20160218,Facebook,FB Advertising,750.63
+Rick Green,100625289,102848801,20160218,FaceBook,FB Advertising,750.59
+Rick Green,100625289,102848820,20160218,Harris County Toll Road Authority,Toll Road fees,37.00
+Rick Green,100625289,102848849,20160218,Pac N Sac,Fuel to event,35.56
+Rick Green,100625289,102848893,20160218,Anedot,Credit card fees,224.67
+Rick Green,100625289,102848802,20160219,Facebook,FB Advertising,750.45
+Rick Green,100625289,102848844,20160220,Llano County Republican Party,ticket to dinner,30.00
+Rick Green,100625289,102848894,20160220,Anedot,credit card fees,37.32
+Rick Green,100625289,102848904,20160220,Grayson County Republican Party,2 dinner tickets,100.00
+Rick Green,100640053,102945817,20160221,Preston Cone,campaign consulting,3000.00
+Rick Green,100640053,102945825,20160221,AJ Rohrer,reimbursement for fuel to events,73.06
+Rick Green,100640053,102945833,20160221,Harris County Toll Road Authority,toll road expense to events,36.50
+Rick Green,100640053,102945838,20160222,Macias Strategies,campaign consulting,1000.00
+Rick Green,100640053,102945844,20160222,Light Studios,Video production work,8000.00
+Rick Green,100640053,102946428,20160222,FaceBook,FB advertising,751.28
+Rick Green,100640053,102946435,20160222,Facebook,FB advertising,750.79
+Rick Green,100640053,102946445,20160222,FaceBook,FB advertising,750.03
+Rick Green,100640053,102946458,20160222,Bigs Gas,Fuel to events,34.50
+Rick Green,100640053,102946552,20160222,StreamSend,fee for email marketing program,159.90
+Rick Green,100640053,102946557,20160222,Pizza Hut,Food for volunteers,45.45
+Rick Green,100640053,102946564,20160223,Hwy 290 General Store,fuel to events,31.46
+Rick Green,100640053,102946567,20160223,FaceBook,FB Advertising,752.52
+Rick Green,100640053,102946577,20160223,HEB Gas,fuel to event,33.68
+Rick Green,100640053,102946582,20160223,Panda Express,Food for campaign staff,94.02
+Rick Green,100640053,102946588,20160223,USPS,postage,20.40
+Rick Green,100640053,102946598,20160224,Harris County Republican Party,dinner ticket,175.00
+Rick Green,100640053,102946610,20160224,Shell Oil & Gas,fuel to event,26.71
+Rick Green,100640053,102946624,20160225,Kingwood Area Republican Women,lunch ticket,40.00
+Rick Green,100640053,102946648,20160225,Shell Oil & Gas,fuel to event,39.77
+Rick Green,100640053,102946789,20160225,UPS,postage/shipping,13.36
+Rick Green,100640053,102946798,20160225,UPS,postage/shipping,12.50
+Rick Green,100640053,102946814,20160225,UPS,postage/shipping,16.66
+Rick Green,100640053,102946821,20160225,UPS,shipping/postage,17.56
+Rick Green,100640053,102952733,20160225,Anedot,credit card fees,40.32
+Rick Green,100640053,102946826,20160226,USPS,postage,27.05
+Rick Green,100640053,102946843,20160226,Spaghetti Warehouse,food for staff,16.00
+Rick Green,100640053,102946850,20160226,Exxon,fuel to events,38.70
+Rick Green,100640053,102946860,20160226,Hampton Inn,campaign lodging,248.68
+Rick Green,100640053,102946926,20160228,Econolodge,staff lodging,184.71
+Rick Green,100640053,102946938,20160229,Republican Party of Rockwall,dinner ticket,125.00
+Rick Green,100640053,102946968,20160229,UPS,shipping campaign materials,16.70
+Rick Green,100640053,102946973,20160229,USPS,postage,6.80
+Rick Green,100640053,102946983,20160229,Cracker Barrel,food for staff,22.80
+Rick Green,100640053,102946997,20160229,Panera Bread,food for staff,36.17
+Rick Green,100640053,102947012,20160229,Hilton Hotel,lunch at event,27.24
+Rick Green,100640053,102947049,20160229,UPS,shipping campaign materials,42.16
+Rick Green,100640053,102947068,20160229,UPS,shipping campaign materials,14.26
+Rick Green,100640053,102947083,20160229,UPS,shipping campaign materials,12.50
+Rick Green,100640053,102947117,20160229,Ace Parking,parking,13.00
+Rick Green,100640053,102947128,20160229,Shell Oil & Gas,fuel to event,37.69
+Rick Green,100640053,102947132,20160229,Jack In The Box,food for staff,19.12
+Rick Green,100640053,102947142,20160229,Exxon Gas,fuel to event,40.43
+Rick Green,100640053,102947159,20160229,UPS,shipping campaign materials,49.44
+Rick Green,100640053,102947171,20160229,Hwy 290 General Store,fuel to event,28.38
+Rick Green,100640053,102947179,20160229,Chick Fila,food for staff,31.19
+Rick Green,100640053,102947192,20160229,Denny's Restaurant,food for staff,42.26
+Rick Green,100640053,102952738,20160229,Anedot,credit card fees,16.73
+Rick Green,100640053,102947096,20160301,Humperdinks Restaurant,Food for staff,48.43
+Rick Green,100640053,102947219,20160301,AAA Self Storage,storage for campaign supplies,255.00
+Rick Green,100640053,102947233,20160301,Ocean Graphics,printing,741.91
+Rick Green,100640053,102947241,20160301,Colton Haas,contract labor,750.00
+Rick Green,100640053,102947250,20160301,Colton Haas,Reimb for fuel to events,121.23
+Rick Green,100640053,102947265,20160301,Ashley Franks,contract labor,500.00
+Rick Green,100640053,102947279,20160301,McKenzie Taylor,contract labor,750.00
+Rick Green,100640053,102947284,20160301,Evan Jaax,contract labor,750.00
+Rick Green,100640053,102947292,20160301,Rosemary Graber,contract labor,1250.00
+Rick Green,100640053,102947299,20160301,Matt Howerton,contract labor,1250.00
+Rick Green,100640053,102947313,20160301,Paul Hastings,contract labor,2000.00
+Rick Green,100640053,102947320,20160301,Paul Hastings,contract labor,4500.00
+Rick Green,100640053,102947340,20160301,Light Studios,video editing work,12000.00
+Rick Green,100640053,102952408,20160301,AJ Rohrer,contract labor,1000.00
+Rick Green,100640053,102952412,20160301,AJ Rohrer,contract labor,850.00
+Rick Green,100640053,102952416,20160301,AJ Rohrer,reimb for fuel to events,101.34
+Rick Green,100640053,102952418,20160301,Facebook,FB advertising,750.90
+Rick Green,100640053,102952423,20160301,FaceBook,FB Advertising,751.67
+Rick Green,100640053,102952430,20160301,Whataburger,food for staff,17.99
+Rick Green,100640053,102952438,20160301,Pizza Hut,Food for election night,122.32
+Rick Green,100640053,102952443,20160301,Econolodge,lodging for staff,79.05
+Rick Green,100640053,102952447,20160301,Austin Griesinger,reimb for fuel to events,84.33
+Rick Green,100640053,102952460,20160301,UPS,shipping,16.48
+Rick Green,100640053,102952491,20160301,Ocean Graphics,campaign materials,106.75
